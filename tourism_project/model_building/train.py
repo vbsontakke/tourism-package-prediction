@@ -64,16 +64,16 @@ print(f'class_weight: {class_weight}')
 
 numeric_features = [
     'Age',
-    'CityTier', 
-    'DurationOfPitch', 
-    'NumberOfPersonVisiting', 
+    'CityTier',
+    'DurationOfPitch',
+    'NumberOfPersonVisiting',
     'NumberOfFollowups',
-    'PreferredPropertyStar', 
-    'NumberOfTrips', 
+    'PreferredPropertyStar',
+    'NumberOfTrips',
     'Passport',
-    'PitchSatisfactionScore', 
-    'OwnCar', 
-    'NumberOfChildrenVisiting', 
+    'PitchSatisfactionScore',
+    'OwnCar',
+    'NumberOfChildrenVisiting',
     'MonthlyIncome'
   ]
 
@@ -162,15 +162,15 @@ with mlflow.start_run():
         # Save the model locally
         model_path = "best_tourism_prediction_model_v1.joblib"
         joblib.dump(best_model, model_path)
-    
+
         # Log the model artifact
         mlflow.log_artifact(model_path, artifact_path="model")
         print(f"Model saved as artifact at: {model_path}")
-        
+
         # Repo details
         repo_id = "vbsontakke/tourism-prediction"
-        repo_type = "model" 
-        
+        repo_type = "model"
+
         # Check if repo exists; create if missing
         try:
             api.repo_info(repo_id=repo_id, repo_type=repo_type)
@@ -184,11 +184,11 @@ with mlflow.start_run():
                 token=token
             )
             print(f"Repo '{repo_id}' created successfully.")
-        
+
         # Verify authentication
         from huggingface_hub import whoami
         print("Authenticated as:", whoami(token=token)["name"])
-        
+
         # upload the best model
         api.upload_file(
             path_or_fileobj="best_tourism_prediction_model_v1.joblib",

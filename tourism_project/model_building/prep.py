@@ -41,16 +41,16 @@ target = 'ProdTaken'
 # List of numerical features in the dataset
 numeric_features = [
     'Age',
-    'CityTier', 
-    'DurationOfPitch', 
-    'NumberOfPersonVisiting', 
+    'CityTier',
+    'DurationOfPitch',
+    'NumberOfPersonVisiting',
     'NumberOfFollowups',
-    'PreferredPropertyStar', 
-    'NumberOfTrips', 
+    'PreferredPropertyStar',
+    'NumberOfTrips',
     'Passport',
-    'PitchSatisfactionScore', 
-    'OwnCar', 
-    'NumberOfChildrenVisiting', 
+    'PitchSatisfactionScore',
+    'OwnCar',
+    'NumberOfChildrenVisiting',
     'MonthlyIncome'
   ]
 

@@ -16,16 +16,16 @@ st.write("Kindly enter the customer details to check whether they are likely to 
 
 numeric_features = [
     'Age',
-    'CityTier', 
-    'DurationOfPitch', 
-    'NumberOfPersonVisiting', 
+    'CityTier',
+    'DurationOfPitch',
+    'NumberOfPersonVisiting',
     'NumberOfFollowups',
-    'PreferredPropertyStar', 
-    'NumberOfTrips', 
+    'PreferredPropertyStar',
+    'NumberOfTrips',
     'Passport',
-    'PitchSatisfactionScore', 
-    'OwnCar', 
-    'NumberOfChildrenVisiting', 
+    'PitchSatisfactionScore',
+    'OwnCar',
+    'NumberOfChildrenVisiting',
     'MonthlyIncome'
   ]
 
@@ -62,16 +62,16 @@ Designation = st.selectbox("Designation (Customer's designation in their current
 # Convert categorical inputs to match model training
 input_data = pd.DataFrame([{
     'Age': Age,
-    'CityTier': CityTier, 
+    'CityTier': CityTier,
     'DurationOfPitch': DurationOfPitch,
-    'NumberOfPersonVisiting': NumberOfPersonVisiting, 
+    'NumberOfPersonVisiting': NumberOfPersonVisiting,
     'NumberOfFollowups': NumberOfFollowups,
-    'PreferredPropertyStar': PreferredPropertyStar, 
-    'NumberOfTrips': NumberOfTrips, 
+    'PreferredPropertyStar': PreferredPropertyStar,
+    'NumberOfTrips': NumberOfTrips,
     'Passport': 1 if Passport == "Yes" else 0,
-    'PitchSatisfactionScore': PitchSatisfactionScore, 
+    'PitchSatisfactionScore': PitchSatisfactionScore,
     'OwnCar': 1 if OwnCar == "Yes" else 0,
-    'NumberOfChildrenVisiting': NumberOfChildrenVisiting, 
+    'NumberOfChildrenVisiting': NumberOfChildrenVisiting,
     'MonthlyIncome': MonthlyIncome,
     'TypeofContact': TypeofContact,
     'Occupation': Occupation,
