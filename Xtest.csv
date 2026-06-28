@@ -1,0 +1,827 @@
+Age,CityTier,DurationOfPitch,NumberOfPersonVisiting,NumberOfFollowups,PreferredPropertyStar,NumberOfTrips,Passport,PitchSatisfactionScore,OwnCar,NumberOfChildrenVisiting,MonthlyIncome,TypeofContact,Occupation,Gender,ProductPitched,MaritalStatus,Designation
+44.0,1,8.0,3,1.0,3.0,2.0,1,4,1,0.0,22879.0,Self Enquiry,Salaried,Female,Standard,Married,Senior Manager
+35.0,3,20.0,3,4.0,3.0,3.0,0,1,1,2.0,27306.0,Self Enquiry,Small Business,Male,Standard,Married,Senior Manager
+47.0,3,7.0,4,4.0,5.0,3.0,0,2,1,2.0,29131.0,Self Enquiry,Small Business,Female,Standard,Married,Senior Manager
+32.0,1,6.0,3,3.0,4.0,2.0,0,3,1,0.0,21220.0,Self Enquiry,Salaried,Male,Deluxe,Married,Manager
+59.0,1,9.0,3,4.0,3.0,6.0,0,2,1,2.0,21157.0,Self Enquiry,Large Business,Male,Basic,Single,Executive
+44.0,3,11.0,2,3.0,4.0,1.0,0,5,1,1.0,33213.0,Self Enquiry,Small Business,Male,King,Divorced,VP
+32.0,1,35.0,2,4.0,4.0,2.0,0,3,1,0.0,17837.0,Self Enquiry,Salaried,Female,Basic,Single,Executive
+27.0,3,7.0,3,4.0,3.0,3.0,0,5,0,2.0,23974.0,Self Enquiry,Salaried,Male,Deluxe,Married,Manager
+38.0,3,8.0,2,4.0,3.0,4.0,0,5,1,1.0,20249.0,Company Invited,Salaried,Male,Deluxe,Divorced,Manager
+32.0,1,12.0,3,4.0,3.0,2.0,1,4,1,1.0,23499.0,Self Enquiry,Large Business,Male,Basic,Married,Executive
+40.0,1,30.0,3,3.0,3.0,2.0,0,3,1,1.0,18319.0,Self Enquiry,Large Business,Male,Deluxe,Married,Manager
+38.0,1,20.0,3,4.0,3.0,3.0,0,1,0,1.0,22963.0,Self Enquiry,Small Business,Male,Deluxe,Married,Manager
+35.0,3,6.0,3,3.0,3.0,2.0,0,5,1,0.0,23789.0,Company Invited,Small Business,Fe Male,Standard,Single,Senior Manager
+35.0,1,8.0,3,3.0,5.0,2.0,1,1,1,1.0,17074.0,Self Enquiry,Salaried,Female,Basic,Married,Executive
+34.0,1,17.0,3,6.0,3.0,2.0,0,5,0,1.0,22086.0,Self Enquiry,Small Business,Male,Basic,Married,Executive
+33.0,1,36.0,3,5.0,4.0,3.0,0,3,1,1.0,21515.0,Self Enquiry,Salaried,Female,Basic,Single,Executive
+51.0,1,15.0,3,3.0,3.0,4.0,0,3,1,0.0,17075.0,Self Enquiry,Salaried,Male,Basic,Divorced,Executive
+29.0,3,30.0,2,1.0,5.0,2.0,0,3,1,1.0,16091.0,Company Invited,Large Business,Male,Basic,Single,Executive
+34.0,3,25.0,3,2.0,3.0,1.0,1,2,1,2.0,20304.0,Company Invited,Small Business,Male,Deluxe,Single,Manager
+38.0,1,14.0,2,4.0,3.0,6.0,0,2,0,1.0,32342.0,Self Enquiry,Small Business,Male,Standard,Single,Senior Manager
+46.0,1,6.0,3,3.0,5.0,1.0,0,2,0,0.0,24396.0,Self Enquiry,Small Business,Male,Standard,Married,Senior Manager
+54.0,2,25.0,2,3.0,4.0,3.0,0,3,1,0.0,25725.0,Self Enquiry,Small Business,Male,Standard,Divorced,Senior Manager
+56.0,1,15.0,2,3.0,3.0,1.0,0,4,0,0.0,26103.0,Self Enquiry,Small Business,Male,Super Deluxe,Married,AVP
+30.0,1,10.0,2,3.0,3.0,19.0,1,4,1,1.0,17285.0,Company Invited,Large Business,Male,Basic,Single,Executive
+26.0,1,6.0,3,3.0,5.0,1.0,0,5,1,2.0,17867.0,Self Enquiry,Small Business,Male,Basic,Single,Executive
+33.0,1,13.0,2,3.0,3.0,1.0,0,4,1,0.0,26691.0,Self Enquiry,Small Business,Male,Standard,Married,Senior Manager
+24.0,1,23.0,3,4.0,4.0,2.0,0,3,1,1.0,17127.0,Self Enquiry,Salaried,Male,Basic,Married,Executive
+30.0,1,36.0,4,6.0,3.0,2.0,0,5,1,3.0,25062.0,Self Enquiry,Salaried,Male,Deluxe,Married,Manager
+33.0,3,8.0,3,3.0,4.0,1.0,0,1,0,0.0,20147.0,Company Invited,Small Business,Female,Deluxe,Single,Manager
+53.0,3,8.0,2,4.0,4.0,3.0,0,1,1,0.0,22525.0,Company Invited,Small Business,Female,Standard,Married,Senior Manager
+29.0,3,14.0,3,4.0,5.0,2.0,0,3,1,2.0,23576.0,Company Invited,Salaried,Male,Deluxe,Single,Manager
+39.0,1,15.0,2,3.0,5.0,2.0,0,4,1,0.0,20151.0,Self Enquiry,Small Business,Male,Deluxe,Married,Manager
+46.0,3,9.0,4,4.0,4.0,2.0,0,5,1,3.0,23483.0,Self Enquiry,Salaried,Male,Deluxe,Married,Manager
+35.0,1,14.0,3,4.0,4.0,2.0,0,3,1,1.0,30672.0,Self Enquiry,Salaried,Female,Standard,Single,Senior Manager
+35.0,3,9.0,4,4.0,3.0,8.0,0,5,0,1.0,20909.0,Company Invited,Small Business,Female,Basic,Married,Executive
+33.0,1,7.0,4,5.0,4.0,8.0,0,3,0,3.0,21010.0,Company Invited,Salaried,Female,Basic,Married,Executive
+29.0,1,16.0,2,4.0,3.0,2.0,0,4,1,0.0,21623.0,Company Invited,Salaried,Female,Basic,Single,Executive
+41.0,3,16.0,2,3.0,3.0,1.0,0,1,0,1.0,21230.0,Company Invited,Salaried,Male,Deluxe,Single,Manager
+43.0,1,36.0,3,6.0,3.0,6.0,0,3,1,1.0,22950.0,Self Enquiry,Small Business,Male,Deluxe,Single,Manager
+35.0,3,13.0,3,6.0,3.0,2.0,0,4,0,2.0,21029.0,Company Invited,Small Business,Female,Basic,Married,Executive
+41.0,3,12.0,3,3.0,3.0,4.0,1,1,0,0.0,28591.0,Self Enquiry,Salaried,Female,Standard,Single,Senior Manager
+33.0,1,6.0,2,4.0,3.0,1.0,0,4,0,0.0,21949.0,Self Enquiry,Salaried,Female,Deluxe,Single,Manager
+40.0,1,15.0,2,3.0,3.0,1.0,0,4,0,0.0,28499.0,Company Invited,Small Business,Fe Male,Standard,Single,Senior Manager
+26.0,1,9.0,3,3.0,5.0,1.0,0,3,0,1.0,18102.0,Company Invited,Large Business,Male,Basic,Single,Executive
+41.0,1,25.0,2,3.0,5.0,3.0,0,1,0,0.0,18072.0,Self Enquiry,Salaried,Male,Deluxe,Married,Manager
+37.0,1,17.0,2,3.0,3.0,2.0,1,3,0,1.0,27185.0,Company Invited,Salaried,Male,Standard,Married,Senior Manager
+31.0,3,13.0,2,4.0,3.0,4.0,0,4,1,1.0,17329.0,Self Enquiry,Salaried,Male,Basic,Married,Executive
+45.0,3,8.0,3,6.0,4.0,8.0,0,3,0,2.0,21040.0,Self Enquiry,Salaried,Male,Deluxe,Single,Manager
+33.0,1,9.0,3,3.0,5.0,2.0,1,5,1,2.0,18348.0,Company Invited,Salaried,Male,Basic,Single,Executive
+33.0,1,9.0,4,4.0,4.0,3.0,0,4,0,1.0,21048.0,Self Enquiry,Small Business,Female,Basic,Divorced,Executive
+33.0,1,14.0,3,3.0,3.0,3.0,1,3,0,2.0,21388.0,Self Enquiry,Salaried,Male,Deluxe,Single,Manager
+30.0,3,18.0,2,3.0,3.0,1.0,0,2,1,0.0,21577.0,Self Enquiry,Large Business,Female,Deluxe,Single,Manager
+42.0,1,25.0,2,2.0,3.0,7.0,1,3,1,1.0,17759.0,Company Invited,Small Business,Male,Basic,Married,Executive
+46.0,1,8.0,2,3.0,3.0,7.0,0,5,1,0.0,32861.0,Self Enquiry,Salaried,Male,Super Deluxe,Married,AVP
+51.0,1,16.0,4,4.0,3.0,6.0,0,5,1,3.0,21058.0,Self Enquiry,Salaried,Male,Basic,Married,Executive
+30.0,1,8.0,2,5.0,3.0,3.0,0,1,1,0.0,21091.0,Self Enquiry,Salaried,Female,Deluxe,Single,Manager
+37.0,1,25.0,3,3.0,3.0,6.0,0,5,0,1.0,22366.0,Company Invited,Salaried,Male,Basic,Divorced,Executive
+28.0,2,6.0,2,3.0,3.0,2.0,0,4,0,1.0,17706.0,Company Invited,Salaried,Male,Basic,Married,Executive
+42.0,1,12.0,2,3.0,5.0,1.0,0,3,1,0.0,28348.0,Self Enquiry,Small Business,Male,Standard,Married,Senior Manager
+44.0,1,10.0,2,3.0,4.0,1.0,0,2,1,0.0,20933.0,Self Enquiry,Small Business,Male,Deluxe,Single,Manager
+39.0,1,9.0,3,5.0,4.0,3.0,0,1,1,1.0,21118.0,Company Invited,Small Business,Female,Basic,Single,Executive
+42.0,1,23.0,2,2.0,5.0,4.0,1,2,0,0.0,21545.0,Self Enquiry,Salaried,Female,Deluxe,Single,Manager
+39.0,1,28.0,2,3.0,5.0,2.0,1,5,1,1.0,25880.0,Company Invited,Small Business,Fe Male,Standard,Single,Senior Manager
+28.0,1,6.0,2,5.0,3.0,1.0,0,3,1,0.0,21674.0,Company Invited,Salaried,Female,Deluxe,Divorced,Manager
+43.0,1,20.0,3,3.0,5.0,7.0,0,5,1,1.0,32159.0,Self Enquiry,Salaried,Male,Super Deluxe,Married,AVP
+45.0,1,22.0,4,4.0,3.0,3.0,0,3,0,2.0,26656.0,Self Enquiry,Small Business,Female,Standard,Divorced,Senior Manager
+53.0,1,13.0,4,4.0,5.0,5.0,1,4,1,2.0,24255.0,Self Enquiry,Large Business,Male,Deluxe,Married,Manager
+42.0,1,16.0,4,4.0,5.0,4.0,0,1,0,1.0,20916.0,Self Enquiry,Salaried,Male,Basic,Married,Executive
+36.0,1,33.0,3,3.0,3.0,7.0,0,3,1,0.0,20237.0,Self Enquiry,Small Business,Male,Deluxe,Divorced,Manager
+22.0,1,7.0,4,5.0,4.0,3.0,1,5,0,3.0,20748.0,Self Enquiry,Large Business,Female,Basic,Single,Executive
+37.0,1,12.0,4,4.0,4.0,2.0,0,2,0,3.0,24592.0,Self Enquiry,Salaried,Male,Deluxe,Single,Manager
+30.0,3,20.0,3,4.0,4.0,7.0,0,3,0,2.0,24443.0,Company Invited,Large Business,Fe Male,Deluxe,Single,Manager
+36.0,1,18.0,4,5.0,5.0,4.0,1,5,1,3.0,28562.0,Company Invited,Small Business,Male,Standard,Married,Senior Manager
+40.0,1,10.0,2,3.0,3.0,2.0,0,5,0,1.0,34033.0,Self Enquiry,Small Business,Female,King,Divorced,VP
+51.0,1,14.0,2,5.0,3.0,3.0,0,2,0,1.0,25650.0,Company Invited,Salaried,Male,Standard,Single,Senior Manager
+39.0,3,7.0,3,5.0,5.0,6.0,0,3,0,2.0,21536.0,Self Enquiry,Salaried,Male,Basic,Single,Executive
+43.0,1,18.0,2,4.0,4.0,2.0,0,3,0,1.0,29336.0,Self Enquiry,Salaried,Male,Super Deluxe,Married,AVP
+35.0,1,10.0,3,3.0,3.0,2.0,0,4,0,0.0,16951.0,Self Enquiry,Salaried,Male,Basic,Married,Executive
+40.0,1,9.0,4,4.0,3.0,2.0,0,2,1,2.0,29616.0,Company Invited,Large Business,Female,Standard,Single,Senior Manager
+27.0,3,17.0,3,4.0,3.0,3.0,0,1,0,1.0,23362.0,Self Enquiry,Small Business,Male,Deluxe,Single,Manager
+26.0,1,8.0,2,3.0,5.0,7.0,1,5,1,0.0,17042.0,Company Invited,Salaried,Male,Basic,Divorced,Executive
+43.0,3,32.0,3,3.0,3.0,2.0,1,2,0,0.0,31959.0,Company Invited,Salaried,Male,Super Deluxe,Divorced,AVP
+32.0,1,18.0,4,4.0,5.0,3.0,1,2,0,3.0,25511.0,Self Enquiry,Small Business,Male,Deluxe,Divorced,Manager
+35.0,1,12.0,3,5.0,5.0,4.0,0,2,0,1.0,30309.0,Self Enquiry,Small Business,Female,Standard,Single,Senior Manager
+34.0,1,11.0,3,5.0,4.0,8.0,0,4,0,2.0,21300.0,Self Enquiry,Small Business,Female,Basic,Married,Executive
+31.0,1,14.0,2,4.0,4.0,2.0,0,4,0,1.0,16261.0,Self Enquiry,Salaried,Female,Basic,Single,Executive
+35.0,3,16.0,4,4.0,3.0,3.0,0,1,0,1.0,24392.0,Self Enquiry,Salaried,Female,Deluxe,Married,Manager
+42.0,3,16.0,3,6.0,3.0,2.0,0,5,1,2.0,24829.0,Company Invited,Salaried,Male,Super Deluxe,Married,AVP
+34.0,1,14.0,2,3.0,5.0,4.0,0,5,1,1.0,20121.0,Self Enquiry,Salaried,Female,Deluxe,Married,Manager
+34.0,1,9.0,3,4.0,5.0,2.0,0,3,1,1.0,21385.0,Self Enquiry,Salaried,Female,Basic,Divorced,Executive
+34.0,1,13.0,2,3.0,4.0,1.0,0,3,1,0.0,26994.0,Self Enquiry,Salaried,Fe Male,Standard,Single,Senior Manager
+39.0,1,36.0,3,4.0,3.0,5.0,0,2,0,2.0,24939.0,Self Enquiry,Large Business,Male,Deluxe,Divorced,Manager
+29.0,1,12.0,3,4.0,3.0,3.0,1,1,0,1.0,22119.0,Self Enquiry,Large Business,Male,Basic,Single,Executive
+35.0,1,8.0,2,3.0,3.0,3.0,0,3,0,1.0,20762.0,Company Invited,Small Business,Male,Deluxe,Married,Manager
+26.0,3,10.0,2,4.0,3.0,2.0,1,2,1,1.0,20828.0,Self Enquiry,Small Business,Male,Deluxe,Single,Manager
+37.0,1,10.0,3,4.0,3.0,7.0,0,2,1,1.0,21513.0,Self Enquiry,Salaried,Female,Basic,Married,Executive
+35.0,1,16.0,4,4.0,5.0,6.0,0,3,0,2.0,24024.0,Company Invited,Salaried,Male,Deluxe,Married,Manager
+40.0,1,9.0,3,4.0,3.0,2.0,0,3,1,1.0,30847.0,Company Invited,Salaried,Male,Super Deluxe,Married,AVP
+33.0,3,11.0,2,3.0,3.0,2.0,1,2,1,0.0,17851.0,Self Enquiry,Small Business,Female,Basic,Single,Executive
+38.0,3,15.0,3,4.0,4.0,1.0,0,4,0,0.0,17899.0,Self Enquiry,Small Business,Male,Basic,Divorced,Executive
+33.0,1,20.0,4,5.0,4.0,3.0,0,5,1,1.0,21421.0,Company Invited,Salaried,Female,Basic,Married,Executive
+29.0,1,6.0,2,4.0,5.0,2.0,1,2,0,0.0,17319.0,Self Enquiry,Salaried,Female,Basic,Divorced,Executive
+34.0,1,14.0,3,4.0,3.0,2.0,0,4,1,1.0,30369.0,Self Enquiry,Small Business,Male,Standard,Married,Senior Manager
+36.0,3,24.0,4,4.0,5.0,5.0,1,3,1,2.0,27644.0,Self Enquiry,Salaried,Male,Deluxe,Divorced,Manager
+23.0,3,8.0,3,3.0,5.0,4.0,0,3,1,1.0,17322.0,Self Enquiry,Large Business,Male,Basic,Married,Executive
+61.0,1,14.0,3,4.0,5.0,7.0,0,5,0,1.0,38244.0,Self Enquiry,Salaried,Female,King,Divorced,VP
+55.0,3,8.0,2,4.0,3.0,1.0,0,5,0,0.0,28577.0,Company Invited,Salaried,Fe Male,Basic,Single,Executive
+61.0,3,35.0,4,5.0,5.0,6.0,0,2,1,1.0,28944.0,Company Invited,Small Business,Female,Standard,Divorced,Senior Manager
+28.0,3,7.0,4,4.0,4.0,2.0,1,1,0,2.0,25027.0,Company Invited,Small Business,Male,Deluxe,Married,Manager
+36.0,1,17.0,3,4.0,4.0,2.0,0,4,1,1.0,21499.0,Company Invited,Salaried,Male,Deluxe,Single,Manager
+41.0,3,35.0,3,6.0,5.0,5.0,0,5,1,1.0,29610.0,Company Invited,Salaried,Male,Standard,Married,Senior Manager
+33.0,1,9.0,4,3.0,3.0,2.0,0,3,1,3.0,23733.0,Self Enquiry,Small Business,Fe Male,Deluxe,Single,Manager
+40.0,1,8.0,2,4.0,3.0,3.0,0,5,0,1.0,17809.0,Self Enquiry,Salaried,Male,Basic,Single,Executive
+31.0,1,10.0,3,4.0,3.0,6.0,0,3,0,2.0,20775.0,Company Invited,Salaried,Male,Basic,Divorced,Executive
+39.0,1,7.0,4,4.0,5.0,3.0,0,4,1,2.0,32260.0,Self Enquiry,Large Business,Female,Standard,Married,Senior Manager
+28.0,1,30.0,3,4.0,5.0,2.0,0,1,1,1.0,23722.0,Company Invited,Large Business,Male,Standard,Single,Senior Manager
+30.0,1,9.0,4,4.0,4.0,2.0,0,5,0,3.0,21858.0,Company Invited,Salaried,Female,Basic,Divorced,Executive
+52.0,1,31.0,2,4.0,3.0,4.0,0,5,0,1.0,28826.0,Company Invited,Small Business,Female,Super Deluxe,Divorced,AVP
+22.0,3,19.0,3,3.0,4.0,3.0,0,5,0,2.0,21394.0,Self Enquiry,Salaried,Female,Basic,Single,Executive
+27.0,3,14.0,2,3.0,4.0,2.0,0,1,0,1.0,21214.0,Self Enquiry,Small Business,Female,Deluxe,Married,Manager
+45.0,1,17.0,4,4.0,3.0,3.0,1,3,1,1.0,21614.0,Self Enquiry,Salaried,Male,Basic,Single,Executive
+36.0,3,16.0,2,4.0,5.0,1.0,0,5,0,0.0,22094.0,Self Enquiry,Small Business,Male,Standard,Married,Senior Manager
+43.0,1,13.0,2,3.0,5.0,1.0,0,5,1,0.0,24985.0,Self Enquiry,Salaried,Female,Standard,Divorced,Senior Manager
+36.0,1,8.0,2,3.0,4.0,1.0,1,3,1,0.0,20410.0,Self Enquiry,Salaried,Female,Deluxe,Single,Manager
+55.0,1,20.0,3,2.0,4.0,1.0,0,2,0,2.0,33722.0,Self Enquiry,Small Business,Male,King,Single,VP
+56.0,1,30.0,3,3.0,3.0,2.0,0,3,0,0.0,17587.0,Self Enquiry,Salaried,Male,Basic,Single,Executive
+42.0,3,6.0,2,3.0,3.0,2.0,0,3,1,0.0,19907.0,Self Enquiry,Salaried,Male,Deluxe,Divorced,Manager
+34.0,3,14.0,3,3.0,5.0,6.0,0,1,1,2.0,21500.0,Self Enquiry,Salaried,Female,Deluxe,Married,Manager
+51.0,1,15.0,3,3.0,3.0,4.0,0,3,1,0.0,17075.0,Self Enquiry,Salaried,Male,Basic,Married,Executive
+40.0,3,11.0,3,5.0,3.0,6.0,0,5,1,1.0,24580.0,Self Enquiry,Salaried,Female,Deluxe,Divorced,Manager
+53.0,1,26.0,3,4.0,3.0,2.0,0,3,1,1.0,22936.0,Company Invited,Small Business,Male,Basic,Divorced,Executive
+50.0,1,27.0,4,4.0,5.0,3.0,0,2,1,3.0,25245.0,Self Enquiry,Small Business,Female,Deluxe,Divorced,Manager
+28.0,1,6.0,3,5.0,4.0,1.0,1,2,1,0.0,17216.0,Self Enquiry,Salaried,Female,Basic,Single,Executive
+38.0,3,23.0,4,5.0,3.0,6.0,0,5,1,3.0,25012.0,Self Enquiry,Small Business,Male,Deluxe,Married,Manager
+49.0,1,26.0,3,3.0,5.0,2.0,0,1,1,0.0,21567.0,Self Enquiry,Small Business,Female,Deluxe,Married,Manager
+30.0,2,24.0,3,5.0,5.0,3.0,0,3,0,1.0,26666.0,Self Enquiry,Salaried,Male,Standard,Single,Senior Manager
+32.0,1,11.0,3,2.0,4.0,1.0,1,2,1,0.0,18298.0,Self Enquiry,Salaried,Male,Basic,Married,Executive
+31.0,1,7.0,3,6.0,3.0,5.0,0,4,1,1.0,22511.0,Self Enquiry,Salaried,Male,Basic,Divorced,Executive
+36.0,1,28.0,3,4.0,3.0,3.0,1,3,0,1.0,22692.0,Self Enquiry,Salaried,Female,Deluxe,Married,Manager
+18.0,3,11.0,3,3.0,4.0,2.0,1,4,1,2.0,16878.0,Company Invited,Small Business,Male,Basic,Single,Executive
+42.0,1,8.0,2,4.0,5.0,1.0,1,4,1,1.0,17593.0,Self Enquiry,Small Business,Female,Basic,Married,Executive
+25.0,3,17.0,4,4.0,3.0,3.0,1,1,0,1.0,22938.0,Self Enquiry,Small Business,Female,Deluxe,Married,Manager
+38.0,3,8.0,3,5.0,3.0,3.0,1,3,0,0.0,20405.0,Self Enquiry,Small Business,Female,Deluxe,Married,Manager
+29.0,1,22.0,3,4.0,3.0,3.0,0,4,1,2.0,20885.0,Self Enquiry,Salaried,Male,Basic,Married,Executive
+29.0,1,24.0,4,4.0,5.0,3.0,0,1,0,2.0,23236.0,Self Enquiry,Small Business,Male,Deluxe,Married,Manager
+29.0,1,27.0,2,1.0,5.0,2.0,0,5,1,1.0,24980.0,Self Enquiry,Salaried,Female,Standard,Married,Senior Manager
+39.0,1,16.0,3,3.0,5.0,2.0,1,3,1,2.0,32068.0,Self Enquiry,Small Business,Male,Super Deluxe,Married,AVP
+47.0,1,11.0,2,3.0,3.0,5.0,0,1,1,0.0,33300.0,Self Enquiry,Salaried,Male,King,Married,VP
+61.0,3,23.0,3,4.0,5.0,2.0,0,4,1,1.0,24083.0,Self Enquiry,Small Business,Male,Deluxe,Single,Manager
+33.0,1,9.0,4,4.0,5.0,3.0,0,1,1,2.0,21117.0,Self Enquiry,Large Business,Male,Basic,Single,Executive
+54.0,1,25.0,3,3.0,5.0,1.0,1,3,0,2.0,20485.0,Self Enquiry,Small Business,Female,Deluxe,Married,Manager
+42.0,3,10.0,2,3.0,5.0,1.0,0,5,1,0.0,20155.0,Self Enquiry,Small Business,Male,Deluxe,Single,Manager
+36.0,1,12.0,4,4.0,4.0,2.0,0,3,0,1.0,26773.0,Self Enquiry,Large Business,Male,Standard,Single,Senior Manager
+34.0,3,14.0,3,3.0,5.0,6.0,0,2,1,0.0,21500.0,Self Enquiry,Salaried,Female,Deluxe,Divorced,Manager
+27.0,1,32.0,3,6.0,3.0,3.0,0,2,1,2.0,20971.0,Self Enquiry,Salaried,Male,Basic,Single,Executive
+46.0,3,8.0,2,3.0,5.0,4.0,0,1,1,1.0,33947.0,Self Enquiry,Small Business,Female,King,Single,VP
+25.0,1,7.0,3,5.0,3.0,3.0,0,3,1,2.0,23295.0,Self Enquiry,Salaried,Male,Deluxe,Single,Manager
+24.0,1,19.0,4,4.0,3.0,3.0,0,5,1,1.0,21325.0,Self Enquiry,Salaried,Male,Basic,Single,Executive
+46.0,3,16.0,3,3.0,4.0,6.0,0,1,0,2.0,22314.0,Self Enquiry,Salaried,Female,Standard,Married,Senior Manager
+44.0,3,15.0,3,4.0,5.0,4.0,0,1,1,2.0,34190.0,Self Enquiry,Salaried,Male,Basic,Married,Executive
+31.0,1,15.0,2,4.0,5.0,1.0,1,3,1,0.0,17321.0,Company Invited,Small Business,Male,Basic,Single,Executive
+41.0,3,10.0,2,3.0,4.0,2.0,0,3,1,0.0,24355.0,Company Invited,Small Business,Male,Deluxe,Single,Manager
+27.0,2,24.0,3,4.0,3.0,2.0,1,5,0,2.0,21419.0,Company Invited,Salaried,Female,Basic,Married,Executive
+44.0,3,6.0,3,3.0,5.0,6.0,1,1,1,1.0,20454.0,Self Enquiry,Small Business,Female,Deluxe,Married,Manager
+33.0,3,20.0,4,4.0,3.0,4.0,0,2,0,1.0,23081.0,Self Enquiry,Salaried,Male,Deluxe,Married,Manager
+37.0,1,6.0,2,3.0,3.0,5.0,0,5,1,1.0,22491.0,Self Enquiry,Large Business,Female,Standard,Single,Senior Manager
+23.0,3,13.0,2,3.0,3.0,2.0,1,1,1,0.0,17275.0,Self Enquiry,Salaried,Male,Basic,Married,Executive
+40.0,1,25.0,3,4.0,3.0,2.0,0,3,0,1.0,23212.0,Self Enquiry,Salaried,Male,Deluxe,Single,Manager
+25.0,1,16.0,3,4.0,5.0,4.0,1,3,0,2.0,21850.0,Company Invited,Small Business,Male,Basic,Single,Executive
+37.0,1,20.0,3,3.0,5.0,2.0,0,4,1,0.0,18034.0,Self Enquiry,Salaried,Female,Basic,Married,Executive
+57.0,1,30.0,2,2.0,3.0,4.0,1,4,1,1.0,24439.0,Self Enquiry,Salaried,Male,Standard,Married,Senior Manager
+34.0,1,15.0,2,4.0,4.0,2.0,0,1,1,0.0,23621.0,Self Enquiry,Small Business,Fe Male,Standard,Single,Senior Manager
+19.0,1,31.0,2,1.0,3.0,2.0,1,5,1,0.0,17994.0,Self Enquiry,Salaried,Female,Basic,Single,Executive
+43.0,3,8.0,3,3.0,3.0,2.0,0,3,1,2.0,20675.0,Company Invited,Salaried,Male,Deluxe,Married,Manager
+25.0,3,20.0,4,4.0,4.0,3.0,0,1,0,1.0,20711.0,Company Invited,Salaried,Female,Basic,Divorced,Executive
+26.0,1,9.0,4,2.0,3.0,3.0,0,1,0,2.0,23884.0,Company Invited,Salaried,Male,Deluxe,Married,Manager
+28.0,1,9.0,3,3.0,4.0,1.0,0,4,0,0.0,22655.0,Self Enquiry,Small Business,Female,Standard,Married,Senior Manager
+25.0,1,30.0,3,3.0,3.0,3.0,1,4,0,2.0,21403.0,Self Enquiry,Small Business,Male,Basic,Divorced,Executive
+52.0,1,7.0,4,4.0,3.0,3.0,0,4,1,1.0,21401.0,Self Enquiry,Salaried,Male,Basic,Married,Executive
+35.0,1,15.0,3,2.0,3.0,4.0,0,3,0,2.0,23082.0,Self Enquiry,Small Business,Male,Deluxe,Married,Manager
+22.0,1,25.0,4,4.0,3.0,3.0,0,3,1,2.0,21371.0,Self Enquiry,Salaried,Female,Basic,Single,Executive
+40.0,1,13.0,3,4.0,4.0,6.0,0,3,0,2.0,27054.0,Self Enquiry,Salaried,Fe Male,Standard,Single,Senior Manager
+43.0,1,9.0,3,4.0,3.0,7.0,1,2,0,2.0,21193.0,Company Invited,Small Business,Male,Basic,Single,Executive
+30.0,1,22.0,4,6.0,3.0,2.0,1,5,1,1.0,20846.0,Self Enquiry,Salaried,Female,Basic,Divorced,Executive
+47.0,1,8.0,2,3.0,3.0,4.0,0,5,1,0.0,32169.0,Self Enquiry,Small Business,Female,Super Deluxe,Divorced,AVP
+50.0,3,18.0,3,4.0,3.0,3.0,0,4,0,2.0,26332.0,Self Enquiry,Small Business,Female,Standard,Divorced,Senior Manager
+32.0,3,9.0,3,4.0,3.0,3.0,1,1,1,1.0,28530.0,Company Invited,Salaried,Female,Standard,Married,Senior Manager
+34.0,3,15.0,3,4.0,3.0,2.0,0,2,1,2.0,25782.0,Self Enquiry,Small Business,Male,Deluxe,Married,Manager
+41.0,1,23.0,3,5.0,3.0,8.0,0,5,1,2.0,23772.0,Company Invited,Small Business,Male,Deluxe,Single,Manager
+30.0,3,15.0,2,3.0,3.0,2.0,0,5,0,0.0,16081.0,Self Enquiry,Small Business,Male,Basic,Single,Executive
+51.0,3,19.0,3,4.0,3.0,5.0,1,3,1,2.0,35558.0,Company Invited,Salaried,Male,Deluxe,Single,Manager
+28.0,3,19.0,2,3.0,3.0,4.0,1,5,1,1.0,24854.0,Self Enquiry,Small Business,Fe Male,Deluxe,Single,Manager
+43.0,3,15.0,3,4.0,4.0,2.0,0,3,1,1.0,25503.0,Self Enquiry,Small Business,Male,Deluxe,Married,Manager
+30.0,1,35.0,4,4.0,3.0,6.0,0,5,1,1.0,21192.0,Self Enquiry,Salaried,Female,Basic,Married,Executive
+33.0,1,11.0,4,5.0,3.0,3.0,0,4,1,1.0,24840.0,Self Enquiry,Salaried,Female,Deluxe,Divorced,Manager
+54.0,3,14.0,4,5.0,3.0,2.0,1,1,0,2.0,29612.0,Self Enquiry,Small Business,Female,Standard,Married,Senior Manager
+32.0,3,11.0,2,3.0,4.0,2.0,0,3,1,1.0,21524.0,Company Invited,Salaried,Male,Deluxe,Married,Manager
+39.0,3,17.0,4,4.0,3.0,3.0,0,4,0,3.0,24021.0,Self Enquiry,Salaried,Female,Deluxe,Married,Manager
+37.0,3,17.0,3,5.0,5.0,2.0,0,5,0,1.0,25772.0,Self Enquiry,Small Business,Male,Standard,Married,Senior Manager
+24.0,1,33.0,3,4.0,3.0,3.0,0,2,1,2.0,21582.0,Self Enquiry,Salaried,Male,Basic,Married,Executive
+36.0,3,18.0,3,4.0,3.0,3.0,0,5,0,1.0,23646.0,Company Invited,Small Business,Male,Deluxe,Married,Manager
+36.0,1,32.0,3,3.0,3.0,7.0,0,3,1,0.0,20347.0,Self Enquiry,Salaried,Male,Deluxe,Married,Manager
+33.0,3,6.0,2,2.0,5.0,3.0,0,3,1,0.0,20376.0,Company Invited,Salaried,Female,Deluxe,Divorced,Manager
+36.0,3,7.0,3,4.0,3.0,2.0,0,3,1,1.0,23395.0,Self Enquiry,Small Business,Male,Deluxe,Divorced,Manager
+59.0,1,9.0,3,4.0,3.0,4.0,0,3,0,0.0,17177.0,Self Enquiry,Salaried,Male,Basic,Married,Executive
+51.0,3,35.0,3,5.0,5.0,6.0,1,5,0,1.0,29532.0,Self Enquiry,Small Business,Male,Standard,Married,Senior Manager
+60.0,3,32.0,3,4.0,5.0,2.0,0,3,1,1.0,26315.0,Self Enquiry,Salaried,Fe Male,Standard,Single,Senior Manager
+43.0,1,35.0,3,5.0,3.0,2.0,0,3,0,1.0,23201.0,Company Invited,Large Business,Female,Deluxe,Divorced,Manager
+44.0,1,28.0,4,4.0,3.0,2.0,0,4,0,3.0,20936.0,Company Invited,Small Business,Male,Basic,Divorced,Executive
+45.0,3,35.0,3,2.0,3.0,5.0,1,2,1,2.0,31998.0,Self Enquiry,Small Business,Female,Super Deluxe,Divorced,AVP
+29.0,1,24.0,4,4.0,5.0,3.0,0,2,0,1.0,23236.0,Self Enquiry,Small Business,Male,Deluxe,Married,Manager
+25.0,1,14.0,3,4.0,3.0,3.0,1,4,0,1.0,21564.0,Company Invited,Salaried,Female,Basic,Married,Executive
+25.0,1,24.0,3,5.0,3.0,3.0,0,3,1,2.0,23055.0,Self Enquiry,Small Business,Female,Deluxe,Married,Manager
+42.0,1,14.0,3,3.0,3.0,2.0,0,5,1,1.0,33430.0,Company Invited,Salaried,Male,King,Married,VP
+41.0,1,15.0,3,3.0,5.0,2.0,0,5,1,1.0,17289.0,Self Enquiry,Salaried,Male,Basic,Married,Executive
+47.0,3,22.0,3,6.0,3.0,8.0,1,1,0,2.0,22101.0,Self Enquiry,Small Business,Male,Deluxe,Married,Manager
+53.0,1,8.0,2,1.0,4.0,5.0,0,1,1,0.0,31598.0,Self Enquiry,Small Business,Male,Super Deluxe,Single,AVP
+35.0,3,22.0,3,3.0,4.0,1.0,0,1,1,1.0,23020.0,Self Enquiry,Small Business,Male,Standard,Married,Senior Manager
+55.0,1,8.0,3,3.0,3.0,3.0,1,5,0,1.0,31659.0,Self Enquiry,Salaried,Female,Super Deluxe,Single,AVP
+30.0,1,22.0,3,5.0,3.0,2.0,1,1,1,2.0,22871.0,Self Enquiry,Salaried,Female,Deluxe,Single,Manager
+30.0,1,8.0,2,5.0,3.0,3.0,0,2,0,1.0,21091.0,Self Enquiry,Salaried,Female,Deluxe,Single,Manager
+47.0,1,15.0,3,3.0,3.0,5.0,0,3,1,0.0,17105.0,Self Enquiry,Salaried,Female,Basic,Single,Executive
+29.0,1,21.0,3,5.0,3.0,1.0,1,5,1,0.0,17168.0,Self Enquiry,Salaried,Female,Basic,Divorced,Executive
+28.0,1,15.0,3,3.0,3.0,6.0,0,3,1,1.0,17377.0,Self Enquiry,Small Business,Female,Basic,Married,Executive
+26.0,1,13.0,2,4.0,5.0,1.0,1,4,1,1.0,17875.0,Self Enquiry,Small Business,Female,Standard,Married,Senior Manager
+59.0,3,6.0,2,4.0,3.0,1.0,0,5,1,0.0,20473.0,Company Invited,Salaried,Female,Deluxe,Single,Manager
+34.0,1,9.0,2,4.0,3.0,4.0,0,1,0,0.0,17979.0,Company Invited,Salaried,Male,Basic,Married,Executive
+54.0,3,9.0,3,5.0,4.0,4.0,0,2,0,2.0,26203.0,Company Invited,Small Business,Female,Standard,Divorced,Senior Manager
+44.0,2,6.0,2,4.0,3.0,5.0,0,5,1,1.0,20985.0,Self Enquiry,Salaried,Female,Deluxe,Single,Manager
+45.0,1,9.0,4,2.0,3.0,3.0,0,4,1,1.0,20689.0,Self Enquiry,Salaried,Female,Basic,Divorced,Executive
+47.0,1,7.0,4,4.0,5.0,2.0,0,2,0,1.0,28074.0,Self Enquiry,Small Business,Male,Standard,Married,Senior Manager
+45.0,1,24.0,4,6.0,3.0,4.0,0,4,1,2.0,20968.0,Company Invited,Salaried,Male,Basic,Single,Executive
+32.0,1,10.0,3,4.0,5.0,3.0,1,1,0,1.0,21743.0,Company Invited,Small Business,Male,Basic,Married,Executive
+59.0,1,22.0,3,4.0,3.0,4.0,1,1,1,1.0,34465.0,Company Invited,Salaried,Male,Super Deluxe,Married,AVP
+55.0,1,20.0,3,1.0,4.0,1.0,0,1,1,1.0,33722.0,Self Enquiry,Small Business,Male,King,Single,VP
+34.0,1,7.0,3,2.0,4.0,3.0,1,3,1,1.0,24166.0,Company Invited,Salaried,Female,Deluxe,Married,Manager
+34.0,1,14.0,3,4.0,3.0,3.0,0,5,1,2.0,24646.0,Company Invited,Salaried,Male,Deluxe,Married,Manager
+35.0,1,6.0,2,1.0,3.0,4.0,0,3,1,1.0,17506.0,Self Enquiry,Salaried,Female,Basic,Single,Executive
+44.0,1,29.0,3,3.0,5.0,1.0,0,3,0,2.0,33213.0,Self Enquiry,Small Business,Male,Basic,Single,Executive
+30.0,1,15.0,4,5.0,3.0,3.0,1,3,1,2.0,23734.0,Self Enquiry,Small Business,Male,Deluxe,Married,Manager
+38.0,3,16.0,3,3.0,3.0,2.0,0,4,0,2.0,20343.0,Self Enquiry,Salaried,Female,Deluxe,Married,Manager
+33.0,1,12.0,3,5.0,3.0,2.0,0,1,0,2.0,28357.0,Self Enquiry,Salaried,Male,Deluxe,Single,Manager
+29.0,2,23.0,2,4.0,5.0,2.0,0,3,0,0.0,22988.0,Self Enquiry,Salaried,Male,Standard,Single,Senior Manager
+33.0,1,6.0,3,1.0,3.0,5.0,0,1,1,0.0,31184.0,Self Enquiry,Small Business,Female,Super Deluxe,Married,AVP
+44.0,1,8.0,3,1.0,3.0,2.0,0,4,1,0.0,17011.0,Self Enquiry,Salaried,Female,Basic,Divorced,Executive
+46.0,3,16.0,4,4.0,5.0,6.0,1,2,1,1.0,29439.0,Self Enquiry,Small Business,Male,Standard,Married,Senior Manager
+21.0,3,24.0,3,3.0,3.0,1.0,1,5,0,1.0,17625.0,Company Invited,Small Business,Female,Deluxe,Married,Manager
+29.0,1,17.0,3,4.0,3.0,5.0,0,4,1,2.0,22338.0,Self Enquiry,Salaried,Female,Deluxe,Single,Manager
+60.0,3,13.0,2,1.0,3.0,1.0,1,5,0,0.0,20220.0,Self Enquiry,Small Business,Male,Deluxe,Married,Manager
+29.0,3,16.0,3,3.0,3.0,2.0,0,4,1,0.0,17642.0,Self Enquiry,Salaried,Male,Basic,Single,Executive
+38.0,3,9.0,2,3.0,3.0,1.0,1,3,1,1.0,21861.0,Self Enquiry,Salaried,Male,Deluxe,Single,Manager
+35.0,3,24.0,3,3.0,5.0,2.0,0,4,1,0.0,24069.0,Company Invited,Salaried,Male,Standard,Divorced,Senior Manager
+25.0,1,31.0,3,4.0,4.0,2.0,0,5,0,2.0,22275.0,Self Enquiry,Small Business,Male,Basic,Single,Executive
+34.0,3,17.0,3,2.0,3.0,2.0,1,4,1,2.0,27058.0,Self Enquiry,Small Business,Male,Standard,Married,Senior Manager
+40.0,1,9.0,4,5.0,3.0,3.0,0,1,1,2.0,23231.0,Self Enquiry,Large Business,Female,Deluxe,Single,Manager
+35.0,1,17.0,3,4.0,5.0,3.0,1,5,1,1.0,24884.0,Company Invited,Small Business,Male,Standard,Divorced,Senior Manager
+39.0,1,28.0,2,3.0,5.0,2.0,1,5,1,0.0,25880.0,Company Invited,Small Business,Fe Male,Standard,Single,Senior Manager
+37.0,1,13.0,1,3.0,3.0,5.0,0,1,0,0.0,28664.0,Self Enquiry,Small Business,Male,Standard,Single,Senior Manager
+30.0,1,24.0,3,3.0,3.0,2.0,0,1,1,2.0,17632.0,Self Enquiry,Salaried,Female,Basic,Single,Executive
+36.0,1,9.0,4,4.0,5.0,3.0,1,1,1,2.0,20752.0,Self Enquiry,Salaried,Female,Basic,Married,Executive
+44.0,1,13.0,4,5.0,3.0,3.0,1,4,1,2.0,22759.0,Self Enquiry,Small Business,Female,Deluxe,Single,Manager
+27.0,1,11.0,2,4.0,3.0,2.0,1,3,0,0.0,27808.0,Self Enquiry,Large Business,Male,Standard,Married,Senior Manager
+32.0,2,29.0,3,6.0,3.0,3.0,0,1,0,2.0,28530.0,Self Enquiry,Salaried,Male,Basic,Married,Executive
+30.0,1,9.0,3,3.0,3.0,2.0,0,3,1,1.0,17083.0,Company Invited,Small Business,Female,Basic,Married,Executive
+38.0,1,31.0,2,4.0,4.0,4.0,0,3,1,0.0,27061.0,Self Enquiry,Salaried,Female,Standard,Divorced,Senior Manager
+36.0,1,9.0,4,4.0,5.0,4.0,0,4,0,1.0,23771.0,Company Invited,Salaried,Female,Deluxe,Married,Manager
+32.0,3,13.0,4,6.0,3.0,6.0,1,3,0,3.0,24850.0,Self Enquiry,Salaried,Male,Deluxe,Married,Manager
+40.0,1,6.0,3,4.0,4.0,2.0,0,1,1,1.0,28503.0,Company Invited,Salaried,Male,Super Deluxe,Married,AVP
+46.0,3,8.0,3,5.0,4.0,4.0,1,5,1,0.0,31872.0,Self Enquiry,Large Business,Female,Super Deluxe,Married,AVP
+29.0,1,12.0,2,3.0,3.0,2.0,0,3,0,0.0,18131.0,Self Enquiry,Small Business,Female,Basic,Divorced,Executive
+48.0,3,34.0,4,2.0,3.0,6.0,1,4,1,3.0,25075.0,Company Invited,Salaried,Fe Male,Deluxe,Single,Manager
+32.0,1,15.0,3,3.0,3.0,2.0,1,5,1,2.0,21322.0,Self Enquiry,Salaried,Female,Deluxe,Married,Manager
+36.0,1,14.0,4,4.0,4.0,3.0,1,3,1,2.0,24041.0,Self Enquiry,Salaried,Male,Basic,Single,Executive
+30.0,3,9.0,4,4.0,3.0,3.0,0,2,1,2.0,23327.0,Company Invited,Salaried,Male,Deluxe,Divorced,Manager
+35.0,1,9.0,4,4.0,3.0,4.0,0,4,1,3.0,22711.0,Company Invited,Salaried,Male,Deluxe,Single,Manager
+54.0,1,13.0,3,4.0,3.0,4.0,0,5,1,2.0,21128.0,Self Enquiry,Salaried,Male,Deluxe,Single,Manager
+35.0,3,26.0,4,2.0,3.0,2.0,1,1,0,1.0,23982.0,Company Invited,Small Business,Male,Deluxe,Single,Manager
+41.0,1,16.0,3,4.0,4.0,2.0,1,4,0,1.0,22295.0,Company Invited,Small Business,Male,Basic,Married,Executive
+25.0,1,25.0,3,4.0,3.0,2.0,0,4,0,1.0,21452.0,Self Enquiry,Salaried,Male,Basic,Married,Executive
+37.0,1,11.0,4,4.0,4.0,2.0,0,3,1,2.0,23809.0,Company Invited,Salaried,Female,Deluxe,Married,Manager
+30.0,3,6.0,3,4.0,5.0,2.0,0,4,1,1.0,24714.0,Self Enquiry,Salaried,Male,Deluxe,Married,Manager
+32.0,3,17.0,3,4.0,3.0,4.0,1,1,0,1.0,25261.0,Self Enquiry,Small Business,Female,Deluxe,Married,Manager
+34.0,3,12.0,3,4.0,3.0,3.0,1,2,1,1.0,21529.0,Self Enquiry,Small Business,Female,Basic,Single,Executive
+20.0,1,10.0,2,3.0,5.0,2.0,0,3,1,1.0,17973.0,Self Enquiry,Large Business,Male,Basic,Single,Executive
+37.0,1,10.0,4,2.0,5.0,8.0,0,1,1,3.0,25520.0,Self Enquiry,Salaried,Male,Deluxe,Married,Manager
+30.0,3,32.0,2,4.0,5.0,6.0,0,1,1,1.0,21696.0,Company Invited,Small Business,Female,Deluxe,Single,Manager
+34.0,1,13.0,2,4.0,3.0,5.0,0,5,1,1.0,26403.0,Company Invited,Salaried,Male,Deluxe,Married,Manager
+33.0,1,9.0,3,5.0,5.0,6.0,0,4,0,2.0,20854.0,Self Enquiry,Large Business,Male,Deluxe,Single,Manager
+38.0,1,18.0,3,4.0,3.0,3.0,1,3,1,2.0,30863.0,Company Invited,Salaried,Male,Standard,Married,Senior Manager
+35.0,3,11.0,4,4.0,3.0,4.0,1,4,0,3.0,28391.0,Self Enquiry,Salaried,Male,Standard,Married,Senior Manager
+29.0,1,34.0,3,6.0,5.0,2.0,0,4,1,1.0,23886.0,Self Enquiry,Small Business,Female,Deluxe,Married,Manager
+41.0,1,17.0,3,3.0,3.0,5.0,1,3,0,2.0,20891.0,Self Enquiry,Salaried,Female,Basic,Divorced,Executive
+59.0,2,8.0,2,4.0,3.0,1.0,0,1,0,1.0,33844.0,Company Invited,Salaried,Female,King,Married,VP
+56.0,3,9.0,3,5.0,3.0,2.0,0,5,0,1.0,32255.0,Company Invited,Salaried,Female,Basic,Single,Executive
+28.0,1,10.0,3,4.0,3.0,3.0,0,2,1,1.0,20384.0,Company Invited,Small Business,Male,Basic,Divorced,Executive
+28.0,1,9.0,3,4.0,4.0,2.0,0,5,1,1.0,22146.0,Self Enquiry,Small Business,Male,Basic,Divorced,Executive
+27.0,3,8.0,2,1.0,3.0,1.0,0,1,0,1.0,21500.0,Self Enquiry,Small Business,Female,Deluxe,Single,Manager
+50.0,2,9.0,3,3.0,4.0,2.0,0,1,1,2.0,33200.0,Company Invited,Small Business,Male,King,Married,VP
+38.0,1,6.0,2,3.0,3.0,5.0,1,1,0,1.0,22861.0,Self Enquiry,Salaried,Female,Standard,Single,Senior Manager
+34.0,1,11.0,2,4.0,5.0,3.0,0,2,0,0.0,26631.0,Self Enquiry,Small Business,Fe Male,Standard,Single,Senior Manager
+42.0,1,10.0,2,3.0,3.0,2.0,0,1,0,0.0,34232.0,Self Enquiry,Large Business,Male,King,Married,VP
+31.0,1,12.0,4,5.0,3.0,2.0,0,5,0,1.0,22439.0,Company Invited,Salaried,Male,Basic,Married,Executive
+37.0,2,20.0,3,4.0,4.0,6.0,0,3,1,1.0,20821.0,Self Enquiry,Salaried,Male,Basic,Divorced,Executive
+46.0,3,8.0,2,3.0,5.0,4.0,0,2,0,1.0,33947.0,Self Enquiry,Small Business,Female,King,Single,VP
+41.0,3,10.0,2,3.0,4.0,2.0,0,3,1,0.0,24355.0,Company Invited,Small Business,Male,Deluxe,Single,Manager
+56.0,1,15.0,3,5.0,4.0,3.0,1,3,1,2.0,32255.0,Company Invited,Small Business,Male,Super Deluxe,Married,AVP
+27.0,1,9.0,3,5.0,3.0,2.0,0,3,0,1.0,22582.0,Self Enquiry,Small Business,Male,Basic,Single,Executive
+44.0,1,16.0,3,3.0,3.0,2.0,1,3,1,2.0,17936.0,Self Enquiry,Salaried,Male,Basic,Single,Executive
+29.0,1,7.0,4,5.0,3.0,3.0,0,4,0,2.0,20241.0,Self Enquiry,Salaried,Male,Basic,Married,Executive
+29.0,1,6.0,2,3.0,3.0,1.0,0,2,0,0.0,17058.0,Self Enquiry,Large Business,Male,Basic,Single,Executive
+32.0,1,6.0,3,4.0,4.0,7.0,0,3,0,2.0,17332.0,Company Invited,Salaried,Female,Basic,Married,Executive
+35.0,1,23.0,4,5.0,3.0,3.0,0,5,1,3.0,21231.0,Company Invited,Salaried,Female,Basic,Single,Executive
+33.0,1,14.0,2,1.0,5.0,7.0,0,3,1,1.0,18143.0,Self Enquiry,Salaried,Male,Basic,Married,Executive
+33.0,3,33.0,4,4.0,3.0,2.0,0,4,1,3.0,23143.0,Company Invited,Small Business,Male,Deluxe,Divorced,Manager
+43.0,1,33.0,2,3.0,5.0,1.0,0,4,1,0.0,25820.0,Company Invited,Salaried,Female,Standard,Married,Senior Manager
+44.0,2,9.0,4,4.0,3.0,2.0,0,1,0,1.0,22217.0,Self Enquiry,Salaried,Male,Basic,Single,Executive
+29.0,1,16.0,4,4.0,3.0,7.0,0,3,1,2.0,21055.0,Self Enquiry,Small Business,Female,Basic,Married,Executive
+21.0,1,11.0,3,4.0,5.0,3.0,0,3,1,1.0,21651.0,Self Enquiry,Large Business,Male,Basic,Single,Executive
+38.0,3,9.0,4,4.0,3.0,6.0,1,3,0,3.0,28280.0,Self Enquiry,Small Business,Male,Deluxe,Married,Manager
+39.0,3,8.0,2,1.0,3.0,1.0,0,2,1,1.0,22880.0,Self Enquiry,Salaried,Male,Standard,Single,Senior Manager
+34.0,3,15.0,3,3.0,3.0,2.0,0,1,0,0.0,20714.0,Self Enquiry,Salaried,Female,Deluxe,Married,Manager
+37.0,1,7.0,3,4.0,4.0,2.0,0,5,0,1.0,23906.0,Self Enquiry,Salaried,Female,Deluxe,Divorced,Manager
+51.0,1,12.0,2,3.0,3.0,1.0,0,5,1,0.0,34537.0,Self Enquiry,Salaried,Male,King,Single,VP
+35.0,1,12.0,2,5.0,3.0,2.0,0,5,1,0.0,21646.0,Self Enquiry,Salaried,Male,Deluxe,Single,Manager
+37.0,1,10.0,3,4.0,3.0,7.0,0,1,0,2.0,21513.0,Self Enquiry,Salaried,Female,Basic,Married,Executive
+47.0,1,8.0,2,3.0,3.0,2.0,1,4,1,0.0,31752.0,Self Enquiry,Salaried,Female,Super Deluxe,Married,AVP
+29.0,1,14.0,3,4.0,3.0,2.0,1,3,0,0.0,20056.0,Self Enquiry,Small Business,Male,Deluxe,Divorced,Manager
+56.0,1,6.0,2,3.0,5.0,3.0,0,5,1,1.0,17066.0,Self Enquiry,Salaried,Female,Basic,Divorced,Executive
+40.0,1,32.0,2,3.0,4.0,2.0,0,2,1,0.0,20605.0,Company Invited,Small Business,Female,Deluxe,Married,Manager
+42.0,1,9.0,4,5.0,3.0,4.0,1,1,0,1.0,25489.0,Company Invited,Salaried,Fe Male,Deluxe,Single,Manager
+45.0,3,19.0,2,1.0,3.0,7.0,1,3,1,0.0,33824.0,Self Enquiry,Small Business,Male,Super Deluxe,Single,AVP
+45.0,1,8.0,3,4.0,3.0,1.0,0,4,1,0.0,31792.0,Company Invited,Small Business,Male,Super Deluxe,Divorced,AVP
+41.0,3,8.0,2,3.0,4.0,2.0,0,3,1,1.0,31015.0,Self Enquiry,Salaried,Male,Super Deluxe,Single,AVP
+51.0,3,32.0,3,3.0,3.0,3.0,0,3,0,1.0,31307.0,Self Enquiry,Small Business,Female,Super Deluxe,Divorced,AVP
+32.0,1,7.0,4,5.0,5.0,3.0,0,4,1,2.0,20896.0,Self Enquiry,Salaried,Male,Basic,Married,Executive
+28.0,3,15.0,3,3.0,3.0,2.0,0,3,1,0.0,20253.0,Self Enquiry,Salaried,Male,Deluxe,Single,Manager
+32.0,1,12.0,3,4.0,3.0,2.0,1,4,0,2.0,23499.0,Self Enquiry,Large Business,Male,Basic,Divorced,Executive
+43.0,1,10.0,4,2.0,3.0,4.0,1,5,0,1.0,23909.0,Self Enquiry,Salaried,Female,Deluxe,Divorced,Manager
+38.0,1,9.0,4,5.0,3.0,8.0,1,3,0,1.0,20768.0,Self Enquiry,Free Lancer,Male,Basic,Single,Executive
+46.0,3,11.0,3,3.0,3.0,5.0,1,5,1,1.0,20772.0,Company Invited,Small Business,Male,Deluxe,Single,Manager
+44.0,3,32.0,4,5.0,3.0,7.0,0,4,1,2.0,29476.0,Self Enquiry,Small Business,Male,Standard,Married,Senior Manager
+41.0,3,29.0,4,5.0,3.0,4.0,1,3,1,2.0,25058.0,Self Enquiry,Small Business,Male,Deluxe,Divorced,Manager
+40.0,1,21.0,3,4.0,3.0,2.0,0,1,1,1.0,25435.0,Self Enquiry,Salaried,Female,Standard,Married,Senior Manager
+42.0,3,32.0,3,3.0,4.0,6.0,0,3,1,2.0,28525.0,Company Invited,Small Business,Female,Super Deluxe,Divorced,AVP
+40.0,2,10.0,3,2.0,4.0,2.0,0,1,0,1.0,25067.0,Self Enquiry,Salaried,Female,Deluxe,Married,Manager
+27.0,1,23.0,2,3.0,3.0,2.0,1,5,1,0.0,17394.0,Self Enquiry,Salaried,Female,Basic,Single,Executive
+48.0,3,8.0,2,4.0,4.0,1.0,1,1,1,0.0,22898.0,Self Enquiry,Small Business,Male,Deluxe,Single,Manager
+39.0,1,16.0,3,3.0,5.0,3.0,0,5,1,2.0,20377.0,Self Enquiry,Small Business,Male,Deluxe,Married,Manager
+36.0,1,29.0,3,6.0,3.0,2.0,0,4,1,2.0,22908.0,Self Enquiry,Salaried,Male,Basic,Single,Executive
+51.0,3,10.0,3,5.0,3.0,3.0,1,4,0,1.0,21361.0,Self Enquiry,Small Business,Male,Basic,Divorced,Executive
+48.0,3,10.0,3,4.0,3.0,2.0,1,5,1,2.0,32448.0,Company Invited,Small Business,Female,Super Deluxe,Married,AVP
+35.0,3,23.0,3,3.0,5.0,4.0,1,3,1,1.0,23966.0,Self Enquiry,Salaried,Male,Deluxe,Divorced,Manager
+31.0,1,27.0,3,4.0,5.0,2.0,0,4,1,1.0,28635.0,Self Enquiry,Salaried,Male,Deluxe,Divorced,Manager
+26.0,1,11.0,2,4.0,3.0,2.0,1,1,0,1.0,17366.0,Company Invited,Small Business,Female,Basic,Married,Executive
+54.0,1,25.0,3,3.0,5.0,1.0,1,3,0,0.0,20485.0,Self Enquiry,Small Business,Female,Deluxe,Married,Manager
+39.0,1,9.0,4,4.0,3.0,8.0,1,4,0,1.0,21735.0,Self Enquiry,Small Business,Male,Basic,Divorced,Executive
+44.0,1,16.0,2,3.0,3.0,3.0,1,3,0,1.0,21465.0,Self Enquiry,Salaried,Male,Deluxe,Married,Manager
+48.0,1,10.0,2,4.0,3.0,3.0,0,5,1,1.0,30202.0,Company Invited,Small Business,Male,Super Deluxe,Married,AVP
+43.0,1,13.0,2,3.0,5.0,1.0,0,5,1,0.0,24985.0,Self Enquiry,Salaried,Female,Standard,Married,Senior Manager
+34.0,3,8.0,2,3.0,3.0,2.0,0,5,0,0.0,21274.0,Self Enquiry,Salaried,Male,Deluxe,Single,Manager
+27.0,3,36.0,3,4.0,3.0,7.0,0,5,0,1.0,22984.0,Self Enquiry,Small Business,Male,Deluxe,Married,Manager
+32.0,3,27.0,3,4.0,3.0,3.0,0,2,1,1.0,25610.0,Company Invited,Small Business,Female,Deluxe,Divorced,Manager
+31.0,3,36.0,3,4.0,4.0,5.0,0,4,0,2.0,27928.0,Self Enquiry,Large Business,Male,Standard,Married,Senior Manager
+36.0,1,11.0,3,3.0,4.0,1.0,0,2,0,2.0,20914.0,Self Enquiry,Salaried,Male,Deluxe,Single,Manager
+55.0,3,10.0,3,4.0,5.0,4.0,0,4,1,2.0,24618.0,Self Enquiry,Small Business,Female,Deluxe,Divorced,Manager
+51.0,1,8.0,2,5.0,4.0,6.0,0,1,0,1.0,20482.0,Self Enquiry,Small Business,Male,Deluxe,Married,Manager
+41.0,1,21.0,3,5.0,3.0,3.0,0,3,1,2.0,38304.0,Self Enquiry,Small Business,Male,King,Single,VP
+59.0,3,31.0,2,3.0,5.0,1.0,0,3,1,0.0,22637.0,Self Enquiry,Salaried,Female,Standard,Single,Senior Manager
+24.0,1,15.0,2,3.0,5.0,3.0,1,3,0,1.0,18172.0,Company Invited,Small Business,Male,Basic,Single,Executive
+46.0,3,8.0,3,3.0,5.0,1.0,0,1,1,1.0,32048.0,Self Enquiry,Small Business,Female,Super Deluxe,Married,AVP
+51.0,3,27.0,3,3.0,3.0,1.0,1,5,1,1.0,20441.0,Self Enquiry,Small Business,Male,Deluxe,Single,Manager
+47.0,1,6.0,3,3.0,4.0,1.0,0,5,0,0.0,26957.0,Company Invited,Small Business,Female,Standard,Married,Senior Manager
+44.0,3,16.0,3,6.0,3.0,2.0,0,2,1,2.0,24024.0,Self Enquiry,Small Business,Fe Male,Deluxe,Single,Manager
+36.0,1,16.0,4,5.0,3.0,3.0,1,4,1,3.0,29363.0,Self Enquiry,Salaried,Female,Standard,Married,Senior Manager
+41.0,1,9.0,4,4.0,3.0,3.0,0,3,1,3.0,23339.0,Self Enquiry,Salaried,Male,Deluxe,Single,Manager
+56.0,1,13.0,3,3.0,3.0,1.0,0,4,1,2.0,17339.0,Self Enquiry,Large Business,Male,Basic,Married,Executive
+38.0,1,12.0,3,2.0,3.0,2.0,0,5,1,1.0,22178.0,Company Invited,Large Business,Male,Basic,Single,Executive
+35.0,3,16.0,2,4.0,5.0,1.0,0,5,1,1.0,25306.0,Self Enquiry,Small Business,Male,Standard,Married,Senior Manager
+29.0,1,9.0,3,4.0,3.0,2.0,0,1,0,2.0,26935.0,Self Enquiry,Small Business,Male,Standard,Married,Senior Manager
+44.0,1,14.0,3,4.0,5.0,2.0,0,5,1,1.0,28663.0,Self Enquiry,Salaried,Female,Standard,Married,Senior Manager
+44.0,1,16.0,4,4.0,3.0,5.0,1,3,1,1.0,24357.0,Company Invited,Small Business,Male,Deluxe,Married,Manager
+38.0,1,29.0,2,4.0,3.0,1.0,0,3,1,0.0,24526.0,Company Invited,Salaried,Male,Standard,Single,Senior Manager
+25.0,1,24.0,3,5.0,3.0,3.0,0,3,0,1.0,23055.0,Self Enquiry,Small Business,Female,Deluxe,Married,Manager
+42.0,1,27.0,2,3.0,3.0,3.0,0,2,0,0.0,20265.0,Company Invited,Small Business,Female,Deluxe,Married,Manager
+39.0,3,10.0,2,4.0,3.0,5.0,0,5,1,1.0,20902.0,Self Enquiry,Salaried,Female,Deluxe,Married,Manager
+26.0,1,7.0,3,4.0,3.0,6.0,0,5,1,2.0,21907.0,Self Enquiry,Large Business,Male,Basic,Divorced,Executive
+30.0,3,18.0,3,4.0,5.0,2.0,0,5,1,2.0,17033.0,Company Invited,Salaried,Male,Basic,Married,Executive
+36.0,1,14.0,2,3.0,3.0,2.0,0,4,1,1.0,25096.0,Self Enquiry,Large Business,Female,Standard,Married,Senior Manager
+35.0,1,28.0,3,1.0,4.0,1.0,0,5,1,2.0,26996.0,Self Enquiry,Salaried,Female,Standard,Married,Senior Manager
+28.0,1,15.0,3,3.0,3.0,2.0,0,2,1,1.0,17070.0,Self Enquiry,Small Business,Male,Basic,Divorced,Executive
+26.0,3,12.0,3,5.0,3.0,3.0,1,3,1,1.0,24422.0,Self Enquiry,Small Business,Male,Deluxe,Single,Manager
+30.0,1,15.0,2,4.0,3.0,2.0,0,4,1,1.0,17206.0,Self Enquiry,Small Business,Male,Basic,Single,Executive
+36.0,3,9.0,2,4.0,3.0,2.0,1,1,1,0.0,25325.0,Self Enquiry,Salaried,Male,Standard,Married,Senior Manager
+30.0,1,31.0,4,5.0,3.0,3.0,1,3,1,3.0,21117.0,Company Invited,Salaried,Male,Basic,Single,Executive
+50.0,3,5.0,2,3.0,3.0,5.0,1,5,0,1.0,34331.0,Self Enquiry,Small Business,Male,King,Married,VP
+29.0,3,8.0,3,4.0,4.0,3.0,0,4,0,1.0,21644.0,Self Enquiry,Small Business,Male,Deluxe,Divorced,Manager
+44.0,3,16.0,3,6.0,3.0,2.0,0,1,0,1.0,24024.0,Self Enquiry,Small Business,Fe Male,Deluxe,Single,Manager
+32.0,1,10.0,4,4.0,3.0,2.0,0,4,1,3.0,32353.0,Company Invited,Small Business,Male,Standard,Married,Senior Manager
+24.0,1,27.0,2,4.0,5.0,1.0,0,3,0,0.0,17296.0,Self Enquiry,Large Business,Male,Basic,Married,Executive
+27.0,1,18.0,3,4.0,5.0,3.0,1,3,1,2.0,23419.0,Company Invited,Small Business,Male,Deluxe,Divorced,Manager
+40.0,1,14.0,3,4.0,3.0,2.0,1,4,1,2.0,24094.0,Self Enquiry,Small Business,Male,Basic,Single,Executive
+23.0,1,23.0,4,2.0,3.0,3.0,1,3,0,3.0,21613.0,Company Invited,Small Business,Male,Basic,Married,Executive
+43.0,1,27.0,3,3.0,3.0,1.0,0,4,0,2.0,17258.0,Company Invited,Small Business,Male,Basic,Divorced,Executive
+33.0,1,13.0,2,3.0,3.0,2.0,0,5,1,1.0,20968.0,Company Invited,Salaried,Male,Deluxe,Married,Manager
+50.0,1,15.0,3,3.0,3.0,5.0,0,5,1,2.0,17380.0,Self Enquiry,Salaried,Male,Basic,Married,Executive
+28.0,1,10.0,4,5.0,3.0,3.0,1,1,0,3.0,21244.0,Company Invited,Small Business,Male,Basic,Married,Executive
+53.0,3,6.0,2,3.0,5.0,1.0,0,1,1,1.0,23381.0,Self Enquiry,Small Business,Female,Deluxe,Single,Manager
+50.0,3,6.0,3,3.0,3.0,1.0,0,2,1,1.0,21347.0,Company Invited,Salaried,Female,Deluxe,Divorced,Manager
+35.0,1,24.0,3,4.0,3.0,3.0,1,5,1,1.0,23216.0,Self Enquiry,Salaried,Female,Basic,Single,Executive
+34.0,3,7.0,3,2.0,5.0,4.0,0,3,0,2.0,24054.0,Company Invited,Salaried,Female,Deluxe,Married,Manager
+46.0,3,6.0,3,3.0,5.0,2.0,0,2,1,1.0,25453.0,Self Enquiry,Small Business,Female,Standard,Married,Senior Manager
+52.0,1,17.0,2,3.0,3.0,1.0,0,1,1,0.0,18149.0,Self Enquiry,Salaried,Female,Deluxe,Married,Manager
+47.0,3,9.0,4,6.0,4.0,5.0,1,5,1,1.0,35550.0,Self Enquiry,Large Business,Female,Super Deluxe,Married,AVP
+44.0,1,15.0,3,3.0,5.0,2.0,1,3,1,0.0,17559.0,Self Enquiry,Salaried,Male,Basic,Married,Executive
+33.0,1,32.0,3,4.0,3.0,3.0,1,5,0,1.0,21473.0,Self Enquiry,Salaried,Male,Basic,Single,Executive
+25.0,3,34.0,2,4.0,3.0,3.0,0,4,1,1.0,23639.0,Self Enquiry,Salaried,Male,Deluxe,Married,Manager
+44.0,3,9.0,4,4.0,3.0,3.0,1,3,0,1.0,26525.0,Self Enquiry,Small Business,Male,Deluxe,Married,Manager
+33.0,1,6.0,3,3.0,3.0,2.0,1,2,1,0.0,28458.0,Company Invited,Salaried,Fe Male,Standard,Single,Senior Manager
+37.0,1,17.0,4,4.0,3.0,5.0,0,3,0,3.0,25772.0,Self Enquiry,Large Business,Female,Standard,Divorced,Senior Manager
+30.0,1,13.0,2,4.0,4.0,2.0,0,5,0,0.0,17141.0,Self Enquiry,Small Business,Male,Basic,Married,Executive
+42.0,3,13.0,3,4.0,3.0,3.0,0,5,1,1.0,27919.0,Self Enquiry,Small Business,Male,Standard,Single,Senior Manager
+30.0,1,9.0,3,3.0,3.0,2.0,0,3,1,1.0,17083.0,Company Invited,Small Business,Female,Basic,Married,Executive
+37.0,1,10.0,3,4.0,4.0,3.0,0,3,0,2.0,22370.0,Company Invited,Large Business,Male,Basic,Married,Executive
+32.0,1,16.0,3,5.0,4.0,2.0,1,3,1,1.0,21335.0,Self Enquiry,Salaried,Male,Basic,Single,Executive
+31.0,1,26.0,3,3.0,3.0,4.0,0,3,1,0.0,24824.0,Company Invited,Salaried,Male,Standard,Divorced,Senior Manager
+50.0,1,15.0,4,5.0,4.0,3.0,0,1,0,1.0,23808.0,Company Invited,Salaried,Male,Deluxe,Married,Manager
+34.0,1,9.0,4,4.0,3.0,6.0,0,3,0,3.0,21174.0,Self Enquiry,Small Business,Male,Basic,Single,Executive
+39.0,1,19.0,2,5.0,5.0,4.0,0,5,1,1.0,24966.0,Company Invited,Salaried,Male,Deluxe,Married,Manager
+34.0,3,10.0,3,3.0,3.0,3.0,1,4,0,2.0,24713.0,Self Enquiry,Salaried,Male,Standard,Married,Senior Manager
+48.0,3,11.0,4,4.0,3.0,5.0,0,4,0,3.0,21654.0,Company Invited,Small Business,Male,Deluxe,Single,Manager
+33.0,3,14.0,2,4.0,3.0,1.0,0,2,1,1.0,17342.0,Company Invited,Salaried,Female,Basic,Single,Executive
+43.0,1,28.0,3,4.0,3.0,4.0,0,1,0,1.0,23943.0,Company Invited,Small Business,Female,Deluxe,Married,Manager
+46.0,3,27.0,3,4.0,3.0,2.0,0,1,1,1.0,23528.0,Self Enquiry,Salaried,Female,Deluxe,Single,Manager
+37.0,1,23.0,3,2.0,5.0,3.0,0,1,1,1.0,21421.0,Self Enquiry,Salaried,Female,Basic,Single,Executive
+31.0,3,26.0,2,3.0,3.0,2.0,0,2,1,0.0,21932.0,Company Invited,Small Business,Female,Deluxe,Divorced,Manager
+23.0,1,18.0,3,4.0,4.0,3.0,0,1,1,2.0,20922.0,Self Enquiry,Small Business,Female,Basic,Married,Executive
+39.0,1,11.0,3,4.0,3.0,2.0,0,5,0,1.0,21984.0,Self Enquiry,Small Business,Female,Basic,Married,Executive
+41.0,1,13.0,4,4.0,3.0,2.0,0,5,1,1.0,31915.0,Self Enquiry,Salaried,Female,Super Deluxe,Single,AVP
+42.0,3,20.0,3,4.0,3.0,1.0,0,3,0,0.0,21244.0,Self Enquiry,Small Business,Female,Deluxe,Single,Manager
+33.0,1,11.0,3,3.0,4.0,7.0,0,3,1,2.0,26878.0,Company Invited,Salaried,Female,Standard,Divorced,Senior Manager
+33.0,3,13.0,3,4.0,3.0,3.0,0,5,1,2.0,23688.0,Self Enquiry,Small Business,Male,Deluxe,Single,Manager
+37.0,1,10.0,2,4.0,4.0,6.0,0,2,1,1.0,23163.0,Self Enquiry,Large Business,Male,Deluxe,Single,Manager
+43.0,3,21.0,2,4.0,3.0,4.0,0,5,1,0.0,21804.0,Company Invited,Salaried,Male,Deluxe,Married,Manager
+36.0,3,19.0,3,4.0,5.0,6.0,1,1,1,0.0,21134.0,Self Enquiry,Small Business,Male,Deluxe,Married,Manager
+37.0,1,25.0,3,2.0,3.0,6.0,0,5,1,2.0,22366.0,Company Invited,Salaried,Male,Basic,Married,Executive
+49.0,1,10.0,2,4.0,3.0,3.0,0,3,0,1.0,33711.0,Self Enquiry,Small Business,Male,King,Married,VP
+45.0,1,26.0,3,5.0,5.0,3.0,1,3,0,0.0,25851.0,Self Enquiry,Small Business,Male,Standard,Married,Senior Manager
+29.0,1,9.0,3,4.0,3.0,8.0,0,3,1,2.0,23060.0,Self Enquiry,Small Business,Male,Basic,Single,Executive
+41.0,1,33.0,4,5.0,3.0,5.0,1,2,1,1.0,23100.0,Company Invited,Small Business,Female,Deluxe,Divorced,Manager
+40.0,1,31.0,3,4.0,3.0,2.0,0,4,1,1.0,22786.0,Self Enquiry,Salaried,Male,Deluxe,Single,Manager
+42.0,1,13.0,3,1.0,4.0,7.0,1,1,0,0.0,17372.0,Self Enquiry,Small Business,Female,Deluxe,Divorced,Manager
+33.0,1,10.0,3,4.0,3.0,5.0,0,2,1,2.0,29837.0,Self Enquiry,Salaried,Female,Standard,Single,Senior Manager
+39.0,1,30.0,3,4.0,3.0,2.0,0,3,0,2.0,24423.0,Self Enquiry,Salaried,Male,Deluxe,Married,Manager
+36.0,3,6.0,2,3.0,3.0,5.0,0,2,1,1.0,21653.0,Company Invited,Small Business,Female,Deluxe,Single,Manager
+32.0,3,14.0,3,5.0,3.0,5.0,0,4,1,2.0,21007.0,Self Enquiry,Salaried,Male,Basic,Divorced,Executive
+20.0,1,17.0,3,4.0,5.0,2.0,1,3,1,2.0,17600.0,Self Enquiry,Small Business,Female,Basic,Single,Executive
+41.0,1,20.0,2,3.0,3.0,5.0,0,4,1,1.0,17451.0,Self Enquiry,Salaried,Male,Basic,Married,Executive
+55.0,1,8.0,3,4.0,3.0,1.0,0,5,0,0.0,17662.0,Self Enquiry,Large Business,Male,Basic,Married,Executive
+25.0,1,7.0,4,4.0,3.0,4.0,1,3,1,3.0,20971.0,Self Enquiry,Small Business,Male,Basic,Divorced,Executive
+32.0,3,15.0,3,4.0,3.0,3.0,0,3,1,1.0,29471.0,Self Enquiry,Salaried,Male,Standard,Married,Senior Manager
+36.0,3,11.0,3,4.0,5.0,2.0,1,4,1,2.0,28260.0,Self Enquiry,Large Business,Male,Standard,Single,Senior Manager
+30.0,1,34.0,3,3.0,3.0,2.0,0,3,0,2.0,20775.0,Self Enquiry,Small Business,Female,Deluxe,Divorced,Manager
+36.0,1,30.0,2,3.0,4.0,1.0,0,3,1,1.0,20674.0,Company Invited,Salaried,Female,Deluxe,Married,Manager
+19.0,3,12.0,4,4.0,4.0,3.0,1,4,1,3.0,20556.0,Company Invited,Small Business,Male,Basic,Single,Executive
+38.0,1,12.0,4,4.0,3.0,2.0,0,3,1,3.0,25025.0,Self Enquiry,Small Business,Male,Deluxe,Married,Manager
+36.0,1,7.0,3,5.0,3.0,8.0,0,1,1,2.0,20936.0,Self Enquiry,Small Business,Male,Basic,Married,Executive
+33.0,3,14.0,2,3.0,5.0,3.0,0,5,1,0.0,21392.0,Self Enquiry,Salaried,Male,Deluxe,Married,Manager
+35.0,1,6.0,3,3.0,5.0,5.0,0,2,0,1.0,17194.0,Company Invited,Small Business,Male,Basic,Divorced,Executive
+32.0,3,13.0,4,2.0,3.0,6.0,0,5,1,2.0,24138.0,Self Enquiry,Small Business,Male,Deluxe,Married,Manager
+28.0,3,11.0,3,3.0,3.0,2.0,0,3,1,0.0,19908.0,Self Enquiry,Small Business,Male,Deluxe,Single,Manager
+29.0,1,9.0,4,4.0,3.0,4.0,0,4,0,2.0,22163.0,Self Enquiry,Salaried,Male,Basic,Single,Executive
+33.0,3,17.0,3,4.0,3.0,3.0,0,4,1,2.0,24074.0,Self Enquiry,Small Business,Male,Deluxe,Single,Manager
+49.0,1,7.0,3,5.0,5.0,2.0,0,4,0,1.0,34080.0,Self Enquiry,Salaried,Female,Super Deluxe,Married,AVP
+36.0,3,9.0,2,3.0,4.0,4.0,1,4,0,1.0,24278.0,Self Enquiry,Small Business,Fe Male,Deluxe,Single,Manager
+48.0,1,9.0,4,4.0,3.0,7.0,0,2,0,2.0,23748.0,Self Enquiry,Small Business,Female,Deluxe,Married,Manager
+38.0,1,8.0,3,1.0,5.0,7.0,1,2,1,2.0,20980.0,Company Invited,Salaried,Female,Deluxe,Single,Manager
+48.0,3,22.0,3,3.0,3.0,1.0,0,4,1,0.0,21439.0,Self Enquiry,Salaried,Female,Deluxe,Married,Manager
+31.0,3,6.0,2,3.0,4.0,2.0,1,5,1,1.0,17302.0,Company Invited,Salaried,Female,Basic,Single,Executive
+26.0,1,14.0,4,5.0,3.0,3.0,0,2,1,3.0,21567.0,Self Enquiry,Small Business,Male,Basic,Divorced,Executive
+36.0,1,9.0,3,4.0,3.0,4.0,0,3,0,2.0,24440.0,Company Invited,Small Business,Male,Deluxe,Married,Manager
+43.0,1,15.0,3,3.0,3.0,4.0,1,3,1,0.0,20679.0,Company Invited,Small Business,Male,Deluxe,Married,Manager
+39.0,1,9.0,4,2.0,5.0,8.0,1,2,1,3.0,24658.0,Company Invited,Salaried,Fe Male,Deluxe,Single,Manager
+35.0,1,12.0,2,5.0,3.0,2.0,0,5,0,1.0,21646.0,Self Enquiry,Salaried,Male,Deluxe,Single,Manager
+51.0,1,14.0,2,4.0,4.0,6.0,0,3,1,1.0,27490.0,Self Enquiry,Salaried,Male,Standard,Divorced,Senior Manager
+45.0,1,15.0,2,3.0,4.0,1.0,0,4,1,0.0,17348.0,Self Enquiry,Salaried,Male,Deluxe,Married,Manager
+44.0,1,19.0,3,5.0,4.0,3.0,0,3,0,2.0,33014.0,Self Enquiry,Salaried,Male,Super Deluxe,Married,AVP
+41.0,1,15.0,4,5.0,3.0,3.0,1,4,1,3.0,27772.0,Self Enquiry,Small Business,Male,Basic,Single,Executive
+38.0,1,17.0,4,4.0,3.0,8.0,0,3,0,3.0,28726.0,Company Invited,Small Business,Male,Standard,Married,Senior Manager
+51.0,1,35.0,4,2.0,3.0,3.0,1,1,0,2.0,21899.0,Self Enquiry,Small Business,Male,Basic,Married,Executive
+23.0,1,10.0,3,4.0,3.0,2.0,1,5,1,2.0,22849.0,Self Enquiry,Salaried,Female,Deluxe,Married,Manager
+50.0,1,8.0,3,3.0,5.0,2.0,0,5,1,1.0,32924.0,Company Invited,Salaried,Male,Super Deluxe,Married,AVP
+59.0,2,12.0,2,3.0,3.0,1.0,0,4,1,0.0,17267.0,Self Enquiry,Small Business,Male,Basic,Divorced,Executive
+34.0,2,9.0,3,4.0,3.0,3.0,0,2,0,1.0,22278.0,Self Enquiry,Salaried,Male,Basic,Divorced,Executive
+28.0,1,30.0,2,4.0,3.0,6.0,1,2,0,0.0,17028.0,Self Enquiry,Salaried,Male,Basic,Single,Executive
+52.0,1,9.0,3,6.0,4.0,7.0,0,1,0,2.0,24160.0,Self Enquiry,Small Business,Male,Deluxe,Married,Manager
+51.0,3,10.0,3,5.0,3.0,3.0,1,4,1,2.0,21361.0,Self Enquiry,Small Business,Male,Basic,Married,Executive
+31.0,1,6.0,3,4.0,5.0,2.0,0,4,0,0.0,17218.0,Self Enquiry,Salaried,Male,Basic,Divorced,Executive
+28.0,1,30.0,2,3.0,4.0,2.0,1,1,0,0.0,17408.0,Self Enquiry,Small Business,Male,Basic,Married,Executive
+41.0,1,22.0,4,5.0,3.0,3.0,0,1,1,2.0,29113.0,Self Enquiry,Salaried,Female,Standard,Married,Senior Manager
+48.0,1,9.0,4,4.0,3.0,7.0,0,1,0,1.0,23748.0,Self Enquiry,Small Business,Female,Deluxe,Married,Manager
+27.0,3,14.0,2,3.0,3.0,2.0,0,1,1,0.0,23726.0,Company Invited,Salaried,Male,Standard,Single,Senior Manager
+33.0,1,21.0,2,3.0,3.0,1.0,1,5,0,0.0,28610.0,Self Enquiry,Small Business,Male,Standard,Divorced,Senior Manager
+28.0,1,26.0,4,5.0,5.0,3.0,0,1,0,1.0,22744.0,Self Enquiry,Salaried,Male,Basic,Married,Executive
+33.0,1,8.0,3,3.0,3.0,5.0,0,3,0,2.0,17496.0,Self Enquiry,Small Business,Male,Basic,Single,Executive
+36.0,2,14.0,3,4.0,5.0,1.0,0,2,1,2.0,17342.0,Self Enquiry,Salaried,Male,Basic,Divorced,Executive
+32.0,1,31.0,4,5.0,5.0,3.0,0,5,1,1.0,25490.0,Self Enquiry,Small Business,Fe Male,Deluxe,Single,Manager
+30.0,3,9.0,4,4.0,3.0,3.0,0,1,1,2.0,23327.0,Company Invited,Salaried,Male,Deluxe,Married,Manager
+29.0,1,16.0,3,4.0,5.0,7.0,1,5,1,0.0,17404.0,Self Enquiry,Salaried,Female,Basic,Single,Executive
+35.0,1,13.0,3,4.0,5.0,4.0,0,2,1,2.0,21638.0,Self Enquiry,Small Business,Male,Basic,Single,Executive
+31.0,3,13.0,3,3.0,3.0,5.0,0,1,0,0.0,22547.0,Self Enquiry,Small Business,Male,Deluxe,Married,Manager
+26.0,3,15.0,3,4.0,3.0,2.0,1,1,1,2.0,23585.0,Self Enquiry,Salaried,Female,Deluxe,Married,Manager
+29.0,1,7.0,3,4.0,3.0,3.0,0,1,0,1.0,20722.0,Self Enquiry,Salaried,Male,Basic,Married,Executive
+35.0,3,35.0,4,5.0,3.0,3.0,0,5,1,1.0,25390.0,Self Enquiry,Small Business,Female,Deluxe,Married,Manager
+47.0,1,25.0,3,4.0,3.0,4.0,0,5,0,1.0,23488.0,Self Enquiry,Small Business,Female,Deluxe,Married,Manager
+19.0,1,15.0,4,4.0,3.0,3.0,0,5,0,1.0,20582.0,Company Invited,Small Business,Male,Basic,Single,Executive
+41.0,1,9.0,3,5.0,3.0,2.0,1,3,0,1.0,21020.0,Self Enquiry,Small Business,Female,Basic,Single,Executive
+60.0,1,9.0,4,5.0,3.0,5.0,1,5,0,3.0,32404.0,Self Enquiry,Salaried,Female,Super Deluxe,Single,AVP
+46.0,3,15.0,3,4.0,3.0,2.0,0,5,1,2.0,24619.0,Self Enquiry,Small Business,Male,Standard,Single,Senior Manager
+29.0,1,14.0,4,4.0,5.0,5.0,1,3,0,3.0,25352.0,Self Enquiry,Salaried,Male,Basic,Single,Executive
+37.0,1,16.0,3,5.0,4.0,4.0,1,4,1,1.0,27525.0,Self Enquiry,Small Business,Male,Deluxe,Married,Manager
+44.0,1,6.0,2,3.0,4.0,2.0,1,3,1,1.0,17342.0,Company Invited,Small Business,Male,Basic,Married,Executive
+34.0,3,7.0,3,3.0,5.0,4.0,0,3,1,1.0,24054.0,Company Invited,Salaried,Female,Deluxe,Divorced,Manager
+50.0,1,10.0,3,3.0,4.0,4.0,0,5,1,0.0,34144.0,Self Enquiry,Salaried,Male,King,Married,VP
+23.0,1,12.0,3,1.0,5.0,2.0,1,3,0,0.0,16601.0,Self Enquiry,Salaried,Male,Basic,Married,Executive
+57.0,1,21.0,4,4.0,4.0,2.0,1,5,1,1.0,23641.0,Self Enquiry,Salaried,Female,Basic,Married,Executive
+35.0,3,15.0,4,2.0,3.0,3.0,0,1,0,3.0,25477.0,Self Enquiry,Large Business,Male,Deluxe,Married,Manager
+30.0,1,32.0,4,5.0,4.0,7.0,0,3,1,3.0,21224.0,Self Enquiry,Large Business,Female,Basic,Married,Executive
+29.0,3,6.0,2,3.0,3.0,2.0,0,3,1,0.0,22918.0,Company Invited,Small Business,Female,Standard,Divorced,Senior Manager
+39.0,1,9.0,3,4.0,3.0,3.0,1,5,1,2.0,20380.0,Company Invited,Salaried,Male,Basic,Divorced,Executive
+30.0,1,7.0,4,6.0,3.0,3.0,0,2,1,1.0,21398.0,Company Invited,Salaried,Male,Basic,Married,Executive
+34.0,1,22.0,3,4.0,3.0,2.0,0,5,1,1.0,17553.0,Company Invited,Salaried,Female,Basic,Single,Executive
+60.0,3,10.0,3,5.0,3.0,7.0,0,3,0,1.0,23849.0,Self Enquiry,Salaried,Fe Male,Deluxe,Single,Manager
+28.0,1,9.0,3,4.0,5.0,3.0,0,3,0,2.0,21019.0,Self Enquiry,Salaried,Female,Basic,Married,Executive
+19.0,3,6.0,3,5.0,5.0,1.0,0,3,1,1.0,17325.0,Company Invited,Large Business,Female,Basic,Single,Executive
+39.0,3,9.0,2,3.0,3.0,5.0,1,4,1,1.0,20238.0,Self Enquiry,Small Business,Female,Deluxe,Divorced,Manager
+42.0,3,7.0,3,3.0,5.0,3.0,0,3,1,2.0,27070.0,Self Enquiry,Small Business,Male,Standard,Divorced,Senior Manager
+52.0,3,28.0,4,4.0,3.0,2.0,1,5,0,3.0,24119.0,Self Enquiry,Small Business,Male,Deluxe,Single,Manager
+37.0,1,13.0,1,3.0,3.0,5.0,0,2,0,0.0,28664.0,Self Enquiry,Small Business,Male,Standard,Single,Senior Manager
+58.0,3,27.0,3,3.0,3.0,5.0,1,5,1,0.0,32875.0,Self Enquiry,Salaried,Female,Super Deluxe,Married,AVP
+59.0,1,8.0,3,4.0,3.0,4.0,1,5,1,0.0,28726.0,Self Enquiry,Salaried,Female,Super Deluxe,Single,AVP
+35.0,1,14.0,3,4.0,4.0,2.0,0,5,0,1.0,30672.0,Self Enquiry,Salaried,Female,Standard,Single,Senior Manager
+36.0,3,24.0,4,4.0,5.0,5.0,1,3,0,3.0,27644.0,Self Enquiry,Salaried,Male,Deluxe,Married,Manager
+33.0,2,9.0,2,3.0,4.0,4.0,1,5,0,1.0,17277.0,Self Enquiry,Salaried,Male,Basic,Married,Executive
+47.0,1,31.0,2,3.0,3.0,3.0,0,3,1,0.0,23633.0,Self Enquiry,Small Business,Male,Standard,Single,Senior Manager
+24.0,1,17.0,4,2.0,3.0,3.0,0,1,0,2.0,22183.0,Self Enquiry,Small Business,Male,Basic,Single,Executive
+33.0,1,31.0,4,4.0,3.0,3.0,0,4,1,3.0,23987.0,Company Invited,Salaried,Male,Deluxe,Married,Manager
+33.0,3,23.0,2,3.0,3.0,2.0,0,3,1,0.0,32444.0,Company Invited,Salaried,Male,Super Deluxe,Single,AVP
+33.0,1,7.0,4,4.0,4.0,3.0,0,3,0,1.0,24898.0,Self Enquiry,Salaried,Male,Deluxe,Divorced,Manager
+35.0,3,10.0,3,6.0,5.0,5.0,0,5,1,2.0,23437.0,Self Enquiry,Salaried,Male,Deluxe,Single,Manager
+37.0,3,18.0,4,5.0,3.0,6.0,0,1,1,2.0,25330.0,Self Enquiry,Small Business,Female,Deluxe,Married,Manager
+36.0,2,33.0,3,4.0,3.0,3.0,1,1,1,1.0,27515.0,Self Enquiry,Salaried,Fe Male,Standard,Single,Senior Manager
+32.0,3,25.0,3,5.0,3.0,4.0,0,3,1,2.0,24610.0,Self Enquiry,Salaried,Male,Standard,Married,Senior Manager
+35.0,1,11.0,3,3.0,4.0,1.0,0,3,0,0.0,23095.0,Self Enquiry,Large Business,Male,Standard,Single,Senior Manager
+38.0,1,17.0,3,2.0,3.0,3.0,1,1,0,2.0,32422.0,Self Enquiry,Salaried,Female,Standard,Married,Senior Manager
+35.0,1,11.0,3,3.0,4.0,1.0,0,3,1,1.0,23095.0,Self Enquiry,Large Business,Male,Standard,Single,Senior Manager
+55.0,3,24.0,2,3.0,4.0,4.0,0,2,0,1.0,31835.0,Self Enquiry,Salaried,Female,Super Deluxe,Single,AVP
+29.0,1,31.0,3,4.0,4.0,3.0,1,1,0,1.0,21086.0,Self Enquiry,Small Business,Male,Basic,Married,Executive
+50.0,1,16.0,3,4.0,3.0,7.0,0,5,0,2.0,25496.0,Self Enquiry,Large Business,Male,Standard,Single,Senior Manager
+31.0,1,6.0,3,1.0,4.0,2.0,0,3,1,2.0,22446.0,Company Invited,Salaried,Female,Standard,Single,Senior Manager
+31.0,3,8.0,2,3.0,3.0,1.0,0,4,1,0.0,18067.0,Self Enquiry,Salaried,Male,Basic,Married,Executive
+46.0,3,33.0,3,5.0,5.0,3.0,0,3,0,1.0,23063.0,Company Invited,Small Business,Male,Deluxe,Married,Manager
+36.0,1,12.0,2,3.0,3.0,1.0,0,5,1,1.0,18210.0,Self Enquiry,Salaried,Male,Basic,Married,Executive
+36.0,1,7.0,3,5.0,3.0,8.0,0,2,1,2.0,20936.0,Self Enquiry,Small Business,Male,Basic,Divorced,Executive
+30.0,1,28.0,2,3.0,3.0,5.0,1,2,0,1.0,17132.0,Self Enquiry,Salaried,Female,Basic,Divorced,Executive
+35.0,1,9.0,2,4.0,3.0,2.0,0,2,1,1.0,16281.0,Company Invited,Salaried,Male,Basic,Divorced,Executive
+40.0,1,10.0,2,3.0,3.0,2.0,0,5,1,1.0,34033.0,Self Enquiry,Small Business,Female,King,Married,VP
+36.0,1,18.0,4,5.0,5.0,4.0,1,5,1,2.0,28562.0,Company Invited,Small Business,Male,Standard,Divorced,Senior Manager
+38.0,1,9.0,2,3.0,3.0,4.0,0,3,1,0.0,17821.0,Company Invited,Salaried,Male,Basic,Married,Executive
+28.0,1,24.0,3,4.0,4.0,2.0,1,4,1,1.0,21736.0,Self Enquiry,Large Business,Male,Basic,Divorced,Executive
+49.0,1,13.0,4,5.0,3.0,4.0,0,2,0,1.0,22918.0,Self Enquiry,Salaried,Male,Deluxe,Single,Manager
+56.0,3,12.0,2,1.0,5.0,1.0,0,3,1,0.0,28212.0,Company Invited,Salaried,Female,Super Deluxe,Married,AVP
+59.0,1,30.0,3,4.0,3.0,3.0,0,3,1,2.0,21050.0,Self Enquiry,Salaried,Male,Basic,Married,Executive
+35.0,1,22.0,2,1.0,4.0,1.0,0,4,1,1.0,17426.0,Self Enquiry,Small Business,Male,Basic,Married,Executive
+29.0,3,10.0,4,4.0,4.0,3.0,0,1,1,1.0,21534.0,Self Enquiry,Small Business,Female,Basic,Married,Executive
+30.0,1,34.0,4,4.0,3.0,6.0,0,1,0,2.0,23013.0,Self Enquiry,Small Business,Female,Deluxe,Married,Manager
+50.0,3,6.0,3,3.0,3.0,4.0,0,1,1,0.0,34517.0,Self Enquiry,Small Business,Female,King,Married,VP
+30.0,1,9.0,2,3.0,5.0,6.0,1,4,0,0.0,17657.0,Self Enquiry,Large Business,Female,Basic,Single,Executive
+36.0,1,7.0,4,4.0,5.0,6.0,0,1,0,2.0,20872.0,Company Invited,Small Business,Male,Basic,Married,Executive
+29.0,1,12.0,3,4.0,3.0,3.0,1,2,1,1.0,22119.0,Self Enquiry,Large Business,Male,Basic,Single,Executive
+29.0,1,8.0,3,3.0,4.0,1.0,0,4,0,0.0,17703.0,Self Enquiry,Salaried,Male,Basic,Divorced,Executive
+54.0,1,8.0,2,3.0,3.0,1.0,0,4,1,0.0,28549.0,Self Enquiry,Large Business,Female,Standard,Divorced,Senior Manager
+41.0,1,8.0,3,4.0,3.0,3.0,1,2,0,0.0,21811.0,Company Invited,Salaried,Female,Deluxe,Single,Manager
+43.0,1,36.0,4,4.0,3.0,4.0,0,3,1,2.0,23234.0,Company Invited,Salaried,Female,Deluxe,Married,Manager
+42.0,1,6.0,3,3.0,5.0,4.0,0,3,0,2.0,17576.0,Self Enquiry,Salaried,Female,Basic,Married,Executive
+33.0,3,11.0,3,4.0,4.0,4.0,0,3,1,1.0,22609.0,Self Enquiry,Salaried,Female,Basic,Divorced,Executive
+35.0,1,10.0,3,5.0,3.0,5.0,0,1,0,1.0,21657.0,Company Invited,Salaried,Male,Basic,Married,Executive
+35.0,1,15.0,4,4.0,3.0,5.0,0,4,1,2.0,24820.0,Self Enquiry,Small Business,Fe Male,Deluxe,Single,Manager
+40.0,3,31.0,2,4.0,4.0,3.0,1,5,0,1.0,24094.0,Self Enquiry,Small Business,Male,Standard,Single,Senior Manager
+29.0,1,24.0,2,4.0,3.0,2.0,1,3,0,0.0,17389.0,Self Enquiry,Small Business,Male,Basic,Single,Executive
+31.0,3,32.0,3,4.0,3.0,2.0,1,3,1,2.0,23414.0,Company Invited,Large Business,Female,Deluxe,Married,Manager
+36.0,1,11.0,2,3.0,5.0,5.0,0,4,1,1.0,23008.0,Self Enquiry,Salaried,Female,Standard,Married,Senior Manager
+27.0,1,8.0,2,3.0,3.0,3.0,0,3,0,1.0,17580.0,Company Invited,Small Business,Male,Basic,Single,Executive
+27.0,1,7.0,3,4.0,4.0,3.0,0,5,1,2.0,25075.0,Company Invited,Salaried,Female,Deluxe,Married,Manager
+32.0,3,14.0,2,3.0,3.0,2.0,0,4,1,1.0,23998.0,Company Invited,Small Business,Fe Male,Standard,Single,Senior Manager
+38.0,2,6.0,2,3.0,4.0,1.0,1,1,1,1.0,17991.0,Company Invited,Salaried,Male,Basic,Married,Executive
+38.0,2,13.0,4,4.0,5.0,6.0,1,2,1,1.0,20751.0,Self Enquiry,Salaried,Male,Basic,Married,Executive
+48.0,1,26.0,2,3.0,3.0,5.0,0,1,1,0.0,17259.0,Self Enquiry,Small Business,Male,Basic,Married,Executive
+25.0,1,14.0,3,4.0,3.0,3.0,1,4,0,1.0,21564.0,Company Invited,Salaried,Female,Basic,Divorced,Executive
+46.0,1,14.0,4,4.0,5.0,3.0,0,2,1,3.0,23888.0,Company Invited,Salaried,Male,Standard,Married,Senior Manager
+60.0,3,22.0,2,3.0,5.0,1.0,0,4,1,0.0,20405.0,Self Enquiry,Small Business,Male,Deluxe,Single,Manager
+31.0,1,9.0,3,4.0,3.0,2.0,0,4,1,1.0,21242.0,Company Invited,Small Business,Female,Basic,Single,Executive
+33.0,1,16.0,3,4.0,5.0,2.0,0,4,1,1.0,22878.0,Self Enquiry,Small Business,Female,Basic,Single,Executive
+20.0,3,29.0,3,4.0,3.0,3.0,1,1,1,1.0,20353.0,Self Enquiry,Small Business,Male,Basic,Single,Executive
+41.0,1,16.0,3,4.0,3.0,2.0,0,4,1,2.0,32177.0,Company Invited,Small Business,Female,Standard,Single,Senior Manager
+29.0,1,13.0,3,4.0,3.0,7.0,0,5,1,1.0,17532.0,Self Enquiry,Small Business,Female,Basic,Married,Executive
+37.0,2,15.0,4,5.0,5.0,2.0,0,2,1,3.0,21020.0,Self Enquiry,Salaried,Male,Basic,Divorced,Executive
+41.0,3,16.0,3,4.0,5.0,2.0,0,3,1,2.0,24151.0,Self Enquiry,Small Business,Male,Deluxe,Married,Manager
+36.0,1,14.0,3,2.0,5.0,1.0,0,3,0,0.0,26713.0,Company Invited,Salaried,Female,Standard,Divorced,Senior Manager
+31.0,3,12.0,3,2.0,3.0,5.0,0,5,1,2.0,20460.0,Self Enquiry,Small Business,Male,Deluxe,Married,Manager
+50.0,3,9.0,2,4.0,3.0,2.0,1,4,0,0.0,17683.0,Self Enquiry,Small Business,Male,Basic,Divorced,Executive
+36.0,3,23.0,2,4.0,4.0,3.0,0,4,1,0.0,20507.0,Self Enquiry,Small Business,Male,Deluxe,Married,Manager
+39.0,1,8.0,3,3.0,3.0,1.0,0,2,1,1.0,25938.0,Company Invited,Large Business,Fe Male,Standard,Single,Senior Manager
+30.0,1,15.0,2,4.0,3.0,2.0,0,4,0,1.0,17206.0,Self Enquiry,Small Business,Male,Basic,Single,Executive
+28.0,1,13.0,3,5.0,3.0,3.0,0,1,1,2.0,21217.0,Self Enquiry,Salaried,Male,Basic,Married,Executive
+42.0,3,13.0,4,4.0,3.0,5.0,1,2,0,2.0,32269.0,Self Enquiry,Salaried,Female,Standard,Single,Senior Manager
+39.0,1,12.0,2,3.0,4.0,5.0,0,3,0,1.0,23376.0,Self Enquiry,Salaried,Female,Standard,Single,Senior Manager
+44.0,1,29.0,3,3.0,4.0,5.0,0,3,0,1.0,17042.0,Company Invited,Small Business,Male,Deluxe,Married,Manager
+32.0,3,20.0,3,4.0,5.0,4.0,0,2,0,1.0,22911.0,Self Enquiry,Small Business,Male,Deluxe,Married,Manager
+42.0,3,17.0,3,6.0,4.0,3.0,0,1,1,1.0,24829.0,Company Invited,Small Business,Male,Deluxe,Single,Manager
+35.0,1,6.0,2,1.0,3.0,4.0,0,3,0,0.0,17506.0,Self Enquiry,Salaried,Female,Basic,Single,Executive
+30.0,1,9.0,3,5.0,5.0,2.0,0,4,1,2.0,22017.0,Company Invited,Small Business,Male,Basic,Single,Executive
+30.0,3,16.0,3,4.0,3.0,2.0,0,2,1,0.0,21578.0,Self Enquiry,Small Business,Male,Deluxe,Divorced,Manager
+56.0,1,15.0,2,3.0,3.0,1.0,0,4,0,0.0,26103.0,Self Enquiry,Small Business,Male,Super Deluxe,Divorced,AVP
+28.0,1,12.0,3,4.0,4.0,3.0,1,3,0,2.0,21156.0,Self Enquiry,Salaried,Female,Basic,Single,Executive
+50.0,3,18.0,3,4.0,3.0,3.0,0,4,0,1.0,26332.0,Self Enquiry,Small Business,Female,Standard,Married,Senior Manager
+28.0,3,11.0,2,3.0,5.0,1.0,0,1,1,0.0,23463.0,Self Enquiry,Small Business,Male,Deluxe,Single,Manager
+33.0,1,8.0,2,3.0,5.0,1.0,0,3,1,0.0,17707.0,Self Enquiry,Salaried,Female,Basic,Divorced,Executive
+36.0,3,14.0,2,3.0,3.0,5.0,0,3,1,0.0,20079.0,Company Invited,Large Business,Male,Deluxe,Married,Manager
+59.0,2,12.0,2,3.0,3.0,1.0,0,4,0,0.0,17267.0,Self Enquiry,Small Business,Male,Basic,Married,Executive
+44.0,1,16.0,3,4.0,3.0,6.0,0,3,0,2.0,21116.0,Company Invited,Salaried,Male,Basic,Single,Executive
+30.0,1,30.0,3,3.0,3.0,2.0,0,2,0,1.0,17693.0,Self Enquiry,Salaried,Male,Basic,Married,Executive
+43.0,3,21.0,2,4.0,3.0,4.0,0,5,0,1.0,21804.0,Company Invited,Salaried,Male,Deluxe,Divorced,Manager
+42.0,1,8.0,3,4.0,3.0,4.0,0,2,0,1.0,21781.0,Self Enquiry,Salaried,Male,Deluxe,Single,Manager
+39.0,3,27.0,2,4.0,3.0,4.0,1,1,0,1.0,21120.0,Self Enquiry,Salaried,Male,Deluxe,Divorced,Manager
+30.0,1,10.0,3,4.0,5.0,3.0,1,3,0,2.0,23401.0,Self Enquiry,Small Business,Male,Basic,Single,Executive
+38.0,1,7.0,3,4.0,3.0,6.0,0,5,1,1.0,26169.0,Self Enquiry,Large Business,Fe Male,Standard,Single,Senior Manager
+30.0,1,15.0,4,6.0,5.0,3.0,1,3,0,2.0,20797.0,Self Enquiry,Salaried,Male,Basic,Married,Executive
+61.0,3,35.0,4,5.0,5.0,6.0,0,1,1,1.0,28944.0,Company Invited,Small Business,Female,Standard,Married,Senior Manager
+30.0,1,34.0,3,3.0,3.0,2.0,0,3,1,2.0,20775.0,Self Enquiry,Small Business,Female,Deluxe,Married,Manager
+39.0,3,7.0,3,5.0,3.0,6.0,0,1,0,2.0,27364.0,Self Enquiry,Salaried,Fe Male,Deluxe,Single,Manager
+46.0,1,8.0,2,3.0,3.0,3.0,0,1,0,0.0,22379.0,Self Enquiry,Large Business,Male,Deluxe,Married,Manager
+20.0,3,27.0,2,1.0,3.0,2.0,0,3,0,0.0,17678.0,Self Enquiry,Small Business,Male,Basic,Single,Executive
+34.0,1,20.0,3,4.0,3.0,5.0,0,3,1,1.0,22130.0,Self Enquiry,Salaried,Female,Basic,Single,Executive
+31.0,1,23.0,3,2.0,3.0,5.0,0,1,1,1.0,23972.0,Self Enquiry,Salaried,Male,Deluxe,Married,Manager
+39.0,1,6.0,3,3.0,3.0,1.0,0,3,0,1.0,17232.0,Self Enquiry,Small Business,Female,Basic,Married,Executive
+38.0,1,8.0,3,3.0,3.0,7.0,1,4,0,0.0,18057.0,Self Enquiry,Small Business,Male,Basic,Divorced,Executive
+29.0,1,34.0,3,3.0,3.0,5.0,0,5,1,0.0,17514.0,Self Enquiry,Salaried,Female,Basic,Married,Executive
+37.0,1,25.0,3,3.0,4.0,5.0,0,4,0,1.0,18022.0,Self Enquiry,Salaried,Male,Basic,Married,Executive
+43.0,1,8.0,3,2.0,3.0,2.0,0,2,0,1.0,17645.0,Self Enquiry,Small Business,Female,Basic,Married,Executive
+42.0,1,15.0,4,4.0,5.0,3.0,1,3,0,3.0,22781.0,Self Enquiry,Small Business,Female,Basic,Married,Executive
+22.0,1,32.0,2,4.0,3.0,2.0,1,3,0,0.0,17814.0,Company Invited,Salaried,Female,Basic,Married,Executive
+36.0,1,12.0,2,5.0,3.0,2.0,0,1,1,0.0,17741.0,Self Enquiry,Salaried,Male,Basic,Married,Executive
+43.0,1,25.0,3,4.0,5.0,8.0,1,1,0,1.0,24088.0,Self Enquiry,Salaried,Male,Deluxe,Married,Manager
+40.0,1,6.0,2,3.0,3.0,1.0,0,1,0,0.0,17406.0,Self Enquiry,Salaried,Male,Basic,Married,Executive
+34.0,3,16.0,4,4.0,5.0,2.0,1,3,0,2.0,26902.0,Self Enquiry,Small Business,Fe Male,Deluxe,Single,Manager
+47.0,3,33.0,4,5.0,4.0,2.0,0,4,1,3.0,26669.0,Company Invited,Salaried,Male,Deluxe,Single,Manager
+48.0,1,21.0,3,3.0,5.0,1.0,0,1,1,0.0,17367.0,Self Enquiry,Salaried,Female,Basic,Married,Executive
+18.0,3,15.0,2,3.0,3.0,2.0,0,5,0,1.0,16611.0,Self Enquiry,Small Business,Male,Basic,Single,Executive
+38.0,3,26.0,3,4.0,4.0,3.0,1,5,0,1.0,26320.0,Company Invited,Small Business,Male,Standard,Single,Senior Manager
+31.0,1,9.0,3,5.0,3.0,7.0,1,2,1,2.0,25555.0,Self Enquiry,Small Business,Fe Male,Deluxe,Single,Manager
+46.0,1,27.0,4,4.0,3.0,2.0,1,3,0,1.0,32174.0,Self Enquiry,Small Business,Male,Super Deluxe,Divorced,AVP
+36.0,1,30.0,4,6.0,3.0,2.0,0,1,1,1.0,21383.0,Self Enquiry,Small Business,Male,Basic,Married,Executive
+21.0,1,9.0,3,4.0,3.0,2.0,0,5,1,1.0,18230.0,Self Enquiry,Small Business,Male,Basic,Single,Executive
+44.0,1,21.0,3,3.0,3.0,2.0,0,3,0,1.0,22978.0,Self Enquiry,Small Business,Female,Standard,Divorced,Senior Manager
+48.0,1,10.0,2,3.0,3.0,2.0,0,5,1,1.0,22898.0,Self Enquiry,Salaried,Male,Standard,Single,Senior Manager
+33.0,1,6.0,2,1.0,4.0,2.0,1,3,0,1.0,20488.0,Company Invited,Salaried,Female,Deluxe,Divorced,Manager
+28.0,1,6.0,2,4.0,4.0,2.0,0,4,1,0.0,17596.0,Company Invited,Small Business,Male,Basic,Married,Executive
+37.0,1,10.0,2,4.0,4.0,6.0,0,1,1,1.0,23163.0,Self Enquiry,Large Business,Male,Deluxe,Single,Manager
+37.0,3,22.0,3,4.0,3.0,5.0,0,5,1,0.0,21334.0,Self Enquiry,Small Business,Male,Deluxe,Married,Manager
+45.0,1,13.0,3,1.0,3.0,5.0,0,1,1,0.0,21434.0,Company Invited,Salaried,Male,Deluxe,Married,Manager
+46.0,3,9.0,2,3.0,3.0,4.0,0,1,1,0.0,32465.0,Self Enquiry,Small Business,Male,Super Deluxe,Married,AVP
+47.0,1,25.0,3,4.0,3.0,7.0,0,3,1,1.0,29205.0,Company Invited,Small Business,Female,Standard,Divorced,Senior Manager
+32.0,1,6.0,3,3.0,5.0,2.0,0,2,0,2.0,17956.0,Self Enquiry,Salaried,Male,Basic,Single,Executive
+39.0,1,16.0,2,3.0,5.0,2.0,1,3,1,1.0,32068.0,Self Enquiry,Small Business,Male,Super Deluxe,Divorced,AVP
+21.0,3,15.0,2,3.0,3.0,2.0,0,4,0,0.0,17610.0,Company Invited,Small Business,Male,Basic,Single,Executive
+38.0,1,32.0,3,5.0,3.0,2.0,0,3,1,1.0,24409.0,Self Enquiry,Small Business,Female,Deluxe,Married,Manager
+45.0,1,6.0,2,3.0,3.0,5.0,0,1,1,1.0,20399.0,Company Invited,Small Business,Male,Deluxe,Single,Manager
+45.0,1,35.0,2,3.0,3.0,5.0,1,5,1,0.0,24380.0,Self Enquiry,Large Business,Male,Standard,Divorced,Senior Manager
+22.0,1,10.0,4,5.0,3.0,3.0,0,5,1,3.0,21908.0,Self Enquiry,Small Business,Male,Basic,Single,Executive
+32.0,1,11.0,3,1.0,4.0,1.0,1,1,1,2.0,18298.0,Self Enquiry,Salaried,Male,Basic,Married,Executive
+37.0,1,9.0,4,4.0,4.0,6.0,1,4,0,1.0,25640.0,Self Enquiry,Salaried,Female,Deluxe,Married,Manager
+40.0,1,8.0,2,4.0,3.0,1.0,1,3,0,0.0,17342.0,Self Enquiry,Small Business,Female,Basic,Single,Executive
+31.0,1,12.0,3,4.0,4.0,2.0,0,3,0,1.0,21100.0,Company Invited,Small Business,Female,Basic,Single,Executive
+52.0,1,7.0,2,5.0,5.0,5.0,0,2,1,1.0,26162.0,Company Invited,Small Business,Fe Male,Standard,Single,Senior Manager
+38.0,1,13.0,3,2.0,5.0,6.0,1,3,1,2.0,24652.0,Self Enquiry,Small Business,Male,Deluxe,Married,Manager
+21.0,3,16.0,3,4.0,3.0,3.0,1,4,1,1.0,21001.0,Company Invited,Small Business,Female,Basic,Single,Executive
+41.0,1,14.0,4,4.0,5.0,5.0,1,3,0,2.0,20844.0,Self Enquiry,Salaried,Male,Basic,Single,Executive
+37.0,3,23.0,4,5.0,5.0,6.0,0,5,1,1.0,24325.0,Self Enquiry,Small Business,Female,Deluxe,Divorced,Manager
+47.0,3,8.0,2,1.0,4.0,7.0,0,1,0,0.0,30972.0,Self Enquiry,Salaried,Female,Super Deluxe,Married,AVP
+36.0,1,7.0,4,4.0,5.0,6.0,0,2,0,2.0,20872.0,Company Invited,Small Business,Male,Basic,Divorced,Executive
+35.0,1,29.0,3,5.0,3.0,1.0,0,1,1,0.0,17705.0,Self Enquiry,Small Business,Male,Basic,Married,Executive
+22.0,1,25.0,3,3.0,3.0,2.0,0,1,1,0.0,17323.0,Self Enquiry,Small Business,Male,Basic,Married,Executive
+26.0,3,35.0,3,5.0,3.0,4.0,0,4,1,2.0,27317.0,Self Enquiry,Salaried,Male,Deluxe,Married,Manager
+26.0,3,15.0,3,2.0,4.0,2.0,0,4,1,1.0,23529.0,Self Enquiry,Salaried,Male,Deluxe,Married,Manager
+29.0,1,16.0,3,3.0,4.0,1.0,0,5,1,0.0,18291.0,Company Invited,Salaried,Female,Basic,Married,Executive
+31.0,2,8.0,3,4.0,5.0,4.0,0,3,0,2.0,21410.0,Self Enquiry,Salaried,Male,Deluxe,Married,Manager
+39.0,3,12.0,2,1.0,3.0,3.0,0,4,1,1.0,23237.0,Self Enquiry,Small Business,Male,Standard,Married,Senior Manager
+46.0,1,36.0,3,4.0,3.0,7.0,0,1,1,1.0,22130.0,Self Enquiry,Small Business,Male,Basic,Single,Executive
+29.0,1,9.0,3,6.0,3.0,7.0,1,3,1,2.0,22142.0,Self Enquiry,Small Business,Male,Basic,Married,Executive
+36.0,1,15.0,2,4.0,4.0,3.0,1,4,1,0.0,23847.0,Self Enquiry,Small Business,Male,Deluxe,Married,Manager
+30.0,3,21.0,3,4.0,5.0,3.0,0,1,0,2.0,22140.0,Self Enquiry,Small Business,Male,Standard,Married,Senior Manager
+34.0,3,23.0,4,4.0,5.0,7.0,0,3,1,1.0,24002.0,Self Enquiry,Small Business,Fe Male,Deluxe,Single,Manager
+41.0,3,31.0,4,2.0,4.0,6.0,1,3,1,1.0,31872.0,Company Invited,Salaried,Female,Super Deluxe,Single,AVP
+27.0,1,12.0,3,4.0,3.0,1.0,0,1,0,1.0,17187.0,Self Enquiry,Small Business,Female,Basic,Married,Executive
+36.0,1,11.0,4,4.0,3.0,3.0,0,4,1,2.0,20629.0,Self Enquiry,Salaried,Male,Basic,Married,Executive
+46.0,1,6.0,3,3.0,5.0,1.0,0,1,0,2.0,24396.0,Self Enquiry,Small Business,Male,Standard,Married,Senior Manager
+44.0,1,8.0,2,3.0,3.0,6.0,1,1,0,1.0,25209.0,Company Invited,Small Business,Male,Standard,Single,Senior Manager
+28.0,1,12.0,2,4.0,3.0,2.0,1,4,1,0.0,17703.0,Company Invited,Salaried,Male,Basic,Married,Executive
+29.0,1,14.0,3,4.0,3.0,2.0,1,3,1,1.0,20056.0,Self Enquiry,Small Business,Male,Deluxe,Married,Manager
+18.0,1,6.0,3,3.0,3.0,2.0,0,5,1,1.0,16611.0,Company Invited,Salaried,Female,Basic,Single,Executive
+43.0,3,11.0,3,4.0,5.0,2.0,0,5,1,2.0,23833.0,Self Enquiry,Small Business,Male,Deluxe,Single,Manager
+38.0,3,10.0,3,4.0,3.0,4.0,0,3,0,1.0,26106.0,Self Enquiry,Salaried,Male,Standard,Single,Senior Manager
+37.0,1,18.0,4,5.0,4.0,3.0,0,4,1,2.0,25177.0,Company Invited,Salaried,Male,Deluxe,Single,Manager
+44.0,1,11.0,2,4.0,3.0,4.0,0,1,0,1.0,18162.0,Company Invited,Salaried,Male,Basic,Single,Executive
+51.0,1,9.0,3,3.0,4.0,4.0,0,5,0,1.0,28734.0,Self Enquiry,Small Business,Female,Super Deluxe,Single,AVP
+40.0,3,6.0,2,5.0,3.0,3.0,1,3,1,0.0,22457.0,Self Enquiry,Small Business,Male,Deluxe,Married,Manager
+38.0,1,32.0,4,4.0,3.0,5.0,1,3,1,3.0,23127.0,Company Invited,Small Business,Female,Deluxe,Married,Manager
+42.0,3,14.0,2,3.0,4.0,1.0,0,3,1,0.0,21825.0,Self Enquiry,Small Business,Male,Deluxe,Married,Manager
+58.0,1,29.0,3,3.0,3.0,2.0,0,3,1,0.0,25312.0,Self Enquiry,Small Business,Female,Standard,Divorced,Senior Manager
+34.0,1,15.0,2,3.0,3.0,1.0,0,5,1,1.0,23500.0,Self Enquiry,Salaried,Male,Standard,Married,Senior Manager
+31.0,1,9.0,3,5.0,3.0,2.0,0,4,0,1.0,21398.0,Self Enquiry,Small Business,Male,Basic,Single,Executive
+37.0,1,15.0,2,3.0,3.0,2.0,1,2,0,0.0,17326.0,Company Invited,Small Business,Male,Basic,Divorced,Executive
+29.0,1,13.0,2,3.0,3.0,4.0,1,4,1,0.0,31124.0,Self Enquiry,Large Business,Female,Basic,Married,Executive
+30.0,3,17.0,3,4.0,4.0,3.0,0,1,1,1.0,20975.0,Self Enquiry,Small Business,Male,Basic,Married,Executive
+26.0,2,31.0,3,3.0,3.0,2.0,0,4,1,0.0,17942.0,Self Enquiry,Salaried,Female,Basic,Divorced,Executive
+59.0,1,30.0,4,4.0,3.0,3.0,0,3,1,1.0,28990.0,Self Enquiry,Small Business,Female,Standard,Married,Senior Manager
+34.0,3,6.0,3,1.0,3.0,1.0,0,5,0,1.0,24725.0,Self Enquiry,Small Business,Male,Deluxe,Married,Manager
+52.0,1,13.0,3,4.0,3.0,2.0,0,5,1,2.0,38215.0,Self Enquiry,Salaried,Male,King,Single,VP
+37.0,3,9.0,2,3.0,3.0,3.0,0,3,0,1.0,22428.0,Self Enquiry,Salaried,Male,Standard,Single,Senior Manager
+38.0,1,6.0,2,1.0,3.0,1.0,0,1,0,0.0,22625.0,Self Enquiry,Salaried,Female,Deluxe,Single,Manager
+46.0,1,16.0,3,4.0,4.0,2.0,0,4,1,1.0,21026.0,Self Enquiry,Salaried,Male,Deluxe,Married,Manager
+49.0,3,36.0,4,4.0,3.0,5.0,0,4,0,1.0,31182.0,Self Enquiry,Small Business,Female,Standard,Divorced,Senior Manager
+33.0,1,16.0,4,4.0,3.0,3.0,1,5,1,3.0,25000.0,Self Enquiry,Salaried,Female,Deluxe,Divorced,Manager
+51.0,3,19.0,4,4.0,3.0,6.0,0,5,1,3.0,27886.0,Company Invited,Small Business,Fe Male,Standard,Single,Senior Manager
+26.0,3,11.0,3,5.0,5.0,3.0,0,3,1,2.0,22934.0,Self Enquiry,Small Business,Male,Deluxe,Divorced,Manager
+24.0,3,6.0,3,3.0,4.0,2.0,1,4,1,2.0,18202.0,Self Enquiry,Large Business,Female,Basic,Single,Executive
+30.0,1,15.0,3,6.0,5.0,5.0,0,1,0,1.0,28393.0,Self Enquiry,Salaried,Female,Deluxe,Married,Manager
+44.0,1,34.0,2,3.0,5.0,4.0,0,1,1,0.0,31328.0,Self Enquiry,Salaried,Male,Super Deluxe,Divorced,AVP
+35.0,1,7.0,4,4.0,4.0,3.0,0,5,1,3.0,23003.0,Self Enquiry,Small Business,Male,Deluxe,Married,Manager
+34.0,3,12.0,2,5.0,3.0,1.0,0,4,0,1.0,17351.0,Company Invited,Small Business,Female,Basic,Married,Executive
+20.0,3,7.0,4,6.0,5.0,2.0,0,3,1,1.0,21003.0,Company Invited,Large Business,Female,Basic,Single,Executive
+29.0,1,31.0,4,5.0,5.0,3.0,0,1,1,2.0,27400.0,Company Invited,Large Business,Male,Standard,Single,Senior Manager
+35.0,1,14.0,4,6.0,3.0,3.0,1,5,1,2.0,24752.0,Company Invited,Salaried,Male,Deluxe,Single,Manager
+41.0,1,27.0,4,4.0,3.0,6.0,0,3,1,2.0,29000.0,Self Enquiry,Large Business,Male,Standard,Married,Senior Manager
+34.0,1,9.0,4,4.0,3.0,6.0,0,3,1,3.0,21174.0,Self Enquiry,Small Business,Male,Basic,Single,Executive
+53.0,1,6.0,3,4.0,4.0,2.0,0,3,1,2.0,29123.0,Self Enquiry,Salaried,Male,Standard,Single,Senior Manager
+36.0,1,29.0,4,3.0,4.0,2.0,0,5,1,2.0,30674.0,Self Enquiry,Salaried,Female,Standard,Married,Senior Manager
+38.0,1,16.0,2,5.0,3.0,4.0,0,1,1,1.0,28206.0,Self Enquiry,Small Business,Female,Standard,Married,Senior Manager
+32.0,1,9.0,4,4.0,3.0,3.0,0,5,0,3.0,22155.0,Self Enquiry,Salaried,Male,Basic,Married,Executive
+29.0,1,6.0,3,5.0,3.0,2.0,0,1,0,2.0,17720.0,Company Invited,Salaried,Male,Basic,Married,Executive
+51.0,3,15.0,3,4.0,4.0,2.0,0,2,1,1.0,22553.0,Self Enquiry,Small Business,Male,Basic,Divorced,Executive
+36.0,1,7.0,2,5.0,3.0,3.0,0,4,1,1.0,21537.0,Self Enquiry,Small Business,Male,Basic,Single,Executive
+36.0,3,23.0,4,4.0,4.0,2.0,0,1,1,2.0,26698.0,Self Enquiry,Small Business,Male,Standard,Married,Senior Manager
+50.0,1,13.0,2,4.0,3.0,6.0,1,4,1,1.0,33740.0,Self Enquiry,Small Business,Female,King,Married,VP
+58.0,1,7.0,3,4.0,3.0,4.0,0,3,1,2.0,25433.0,Self Enquiry,Small Business,Male,Deluxe,Divorced,Manager
+28.0,1,7.0,3,4.0,4.0,3.0,0,3,0,1.0,22494.0,Self Enquiry,Small Business,Male,Basic,Married,Executive
+26.0,1,7.0,4,4.0,3.0,2.0,0,3,1,2.0,23576.0,Self Enquiry,Salaried,Female,Deluxe,Divorced,Manager
+36.0,3,9.0,2,4.0,3.0,2.0,1,2,1,0.0,25325.0,Self Enquiry,Salaried,Male,Standard,Divorced,Senior Manager
+27.0,1,23.0,3,4.0,4.0,4.0,1,2,1,2.0,21051.0,Self Enquiry,Small Business,Male,Basic,Married,Executive
+43.0,1,17.0,1,3.0,3.0,2.0,0,1,1,0.0,22510.0,Self Enquiry,Salaried,Male,Standard,Married,Senior Manager
+33.0,3,15.0,3,3.0,5.0,1.0,1,3,0,0.0,23224.0,Self Enquiry,Small Business,Female,Deluxe,Single,Manager
+31.0,1,29.0,3,4.0,3.0,6.0,1,2,0,2.0,20810.0,Self Enquiry,Salaried,Female,Basic,Divorced,Executive
+45.0,1,14.0,3,5.0,3.0,5.0,0,4,1,1.0,28926.0,Self Enquiry,Small Business,Female,Standard,Divorced,Senior Manager
+57.0,1,14.0,3,6.0,3.0,6.0,0,1,0,1.0,25938.0,Self Enquiry,Salaried,Male,Standard,Single,Senior Manager
+60.0,1,25.0,4,4.0,3.0,8.0,0,3,1,2.0,29190.0,Self Enquiry,Small Business,Male,Standard,Single,Senior Manager
+33.0,1,7.0,3,4.0,3.0,3.0,1,4,1,1.0,24840.0,Self Enquiry,Small Business,Male,Deluxe,Divorced,Manager
+42.0,1,13.0,3,4.0,5.0,4.0,1,4,1,2.0,23399.0,Self Enquiry,Small Business,Male,Basic,Single,Executive
+47.0,3,16.0,4,5.0,3.0,3.0,0,5,1,3.0,28297.0,Self Enquiry,Small Business,Male,Standard,Single,Senior Manager
+50.0,1,13.0,3,5.0,3.0,4.0,1,5,1,1.0,32644.0,Self Enquiry,Salaried,Female,Super Deluxe,Married,AVP
+57.0,1,30.0,2,1.0,3.0,4.0,1,4,1,0.0,24439.0,Self Enquiry,Salaried,Male,Standard,Married,Senior Manager
+44.0,1,9.0,2,3.0,5.0,5.0,0,5,1,1.0,17362.0,Self Enquiry,Salaried,Male,Basic,Divorced,Executive
+41.0,1,21.0,3,5.0,3.0,3.0,0,3,1,2.0,38304.0,Self Enquiry,Small Business,Male,King,Single,VP
+46.0,3,9.0,4,4.0,3.0,6.0,0,1,1,3.0,23832.0,Company Invited,Salaried,Female,Deluxe,Married,Manager
+44.0,1,28.0,4,4.0,3.0,2.0,0,4,1,3.0,20936.0,Company Invited,Small Business,Male,Basic,Married,Executive
+29.0,1,36.0,4,6.0,4.0,3.0,0,1,1,3.0,25227.0,Self Enquiry,Salaried,Male,Deluxe,Divorced,Manager
+36.0,1,23.0,3,3.0,4.0,2.0,0,3,1,2.0,21104.0,Self Enquiry,Small Business,Male,Basic,Divorced,Executive
+20.0,1,16.0,3,4.0,5.0,3.0,0,3,0,2.0,21230.0,Self Enquiry,Salaried,Male,Basic,Single,Executive
+35.0,1,15.0,3,4.0,4.0,1.0,0,1,0,1.0,21540.0,Self Enquiry,Salaried,Male,Deluxe,Single,Manager
+43.0,1,9.0,3,4.0,3.0,3.0,0,1,0,1.0,22767.0,Self Enquiry,Salaried,Female,Deluxe,Married,Manager
+33.0,3,26.0,4,6.0,3.0,5.0,0,3,1,3.0,28288.0,Self Enquiry,Salaried,Male,Standard,Married,Senior Manager
+28.0,1,6.0,2,3.0,3.0,1.0,1,4,0,0.0,17154.0,Company Invited,Small Business,Male,Basic,Single,Executive
+31.0,3,14.0,2,3.0,3.0,2.0,0,3,1,0.0,25793.0,Self Enquiry,Salaried,Male,Standard,Married,Senior Manager
+26.0,1,14.0,4,5.0,3.0,3.0,0,1,0,3.0,21567.0,Self Enquiry,Small Business,Male,Basic,Married,Executive
+39.0,1,16.0,4,4.0,5.0,6.0,0,3,0,3.0,25571.0,Company Invited,Salaried,Male,Deluxe,Married,Manager
+23.0,1,6.0,2,3.0,3.0,2.0,0,4,0,1.0,16223.0,Self Enquiry,Salaried,Male,Basic,Divorced,Executive
+54.0,3,15.0,4,4.0,3.0,7.0,0,3,1,1.0,30514.0,Self Enquiry,Small Business,Male,Super Deluxe,Married,AVP
+33.0,3,14.0,2,3.0,3.0,1.0,0,1,0,0.0,22104.0,Self Enquiry,Small Business,Male,Deluxe,Married,Manager
+52.0,1,31.0,2,4.0,3.0,4.0,0,5,0,1.0,28826.0,Company Invited,Small Business,Female,Super Deluxe,Married,AVP
+40.0,1,16.0,2,1.0,3.0,4.0,1,3,0,1.0,17213.0,Self Enquiry,Salaried,Female,Basic,Married,Executive
+37.0,1,7.0,2,4.0,3.0,2.0,0,1,0,0.0,21474.0,Self Enquiry,Salaried,Female,Deluxe,Married,Manager
+31.0,1,7.0,4,4.0,4.0,2.0,1,4,1,3.0,22257.0,Self Enquiry,Small Business,Male,Basic,Divorced,Executive
+31.0,1,17.0,2,3.0,3.0,4.0,1,3,0,0.0,17356.0,Self Enquiry,Salaried,Male,Basic,Married,Executive
+47.0,1,8.0,3,3.0,3.0,6.0,0,2,0,1.0,20070.0,Self Enquiry,Small Business,Female,Deluxe,Married,Manager
+26.0,2,31.0,3,3.0,3.0,2.0,0,4,1,1.0,17942.0,Self Enquiry,Salaried,Female,Basic,Married,Executive
+20.0,1,17.0,4,5.0,4.0,3.0,1,5,1,2.0,20537.0,Company Invited,Small Business,Female,Basic,Single,Executive
+30.0,3,30.0,3,5.0,5.0,3.0,0,3,1,2.0,26014.0,Self Enquiry,Salaried,Female,Standard,Married,Senior Manager
+45.0,1,31.0,3,6.0,3.0,4.0,0,3,0,2.0,22386.0,Company Invited,Small Business,Male,Basic,Single,Executive
+31.0,1,16.0,4,4.0,5.0,3.0,0,1,1,2.0,21750.0,Company Invited,Small Business,Male,Deluxe,Married,Manager
+31.0,2,14.0,3,1.0,4.0,1.0,0,1,0,2.0,17109.0,Self Enquiry,Small Business,Female,Basic,Single,Executive
+30.0,1,30.0,3,2.0,3.0,3.0,0,2,1,2.0,21378.0,Self Enquiry,Salaried,Male,Basic,Divorced,Executive
+36.0,3,25.0,4,4.0,5.0,3.0,0,4,1,1.0,27747.0,Company Invited,Salaried,Male,Standard,Divorced,Senior Manager
+28.0,1,13.0,4,5.0,3.0,2.0,0,2,1,2.0,20865.0,Self Enquiry,Small Business,Female,Basic,Married,Executive
+37.0,1,33.0,4,4.0,3.0,8.0,0,3,1,1.0,24025.0,Self Enquiry,Salaried,Male,Deluxe,Married,Manager
+19.0,3,6.0,3,5.0,5.0,1.0,0,3,1,0.0,17325.0,Company Invited,Large Business,Female,Basic,Single,Executive
+33.0,1,10.0,2,4.0,4.0,7.0,0,4,0,0.0,17622.0,Self Enquiry,Small Business,Female,Basic,Divorced,Executive
+32.0,3,20.0,4,5.0,5.0,7.0,1,1,1,1.0,20980.0,Self Enquiry,Small Business,Male,Deluxe,Married,Manager
+33.0,1,36.0,4,4.0,3.0,2.0,0,3,1,3.0,22703.0,Company Invited,Small Business,Female,Basic,Single,Executive
+52.0,1,14.0,2,3.0,5.0,1.0,0,1,1,1.0,17950.0,Self Enquiry,Salaried,Female,Basic,Divorced,Executive
+52.0,1,18.0,3,5.0,4.0,5.0,0,1,0,2.0,31820.0,Self Enquiry,Large Business,Female,Super Deluxe,Single,AVP
+47.0,1,9.0,3,4.0,3.0,4.0,0,2,1,1.0,26057.0,Self Enquiry,Large Business,Male,Deluxe,Married,Manager
+48.0,3,35.0,3,3.0,3.0,4.0,0,4,0,1.0,27504.0,Self Enquiry,Small Business,Female,Standard,Married,Senior Manager
+46.0,1,7.0,4,4.0,3.0,5.0,0,5,1,1.0,20948.0,Self Enquiry,Small Business,Female,Basic,Married,Executive
+35.0,3,30.0,4,4.0,3.0,2.0,0,5,1,2.0,23246.0,Company Invited,Small Business,Male,Deluxe,Single,Manager
+44.0,1,16.0,2,3.0,3.0,3.0,1,3,1,1.0,21465.0,Self Enquiry,Salaried,Male,Deluxe,Divorced,Manager
+41.0,3,12.0,3,5.0,5.0,7.0,1,5,0,2.0,29153.0,Company Invited,Salaried,Male,Standard,Divorced,Senior Manager
+46.0,1,30.0,3,4.0,5.0,3.0,1,1,1,1.0,22311.0,Company Invited,Salaried,Male,Deluxe,Married,Manager
+39.0,1,7.0,3,4.0,5.0,5.0,0,1,0,2.0,21297.0,Self Enquiry,Salaried,Female,Basic,Single,Executive
+30.0,3,32.0,2,4.0,5.0,6.0,0,2,0,1.0,21696.0,Company Invited,Small Business,Female,Deluxe,Single,Manager
+43.0,1,9.0,3,5.0,5.0,2.0,1,4,1,1.0,21271.0,Self Enquiry,Small Business,Female,Basic,Married,Executive
+28.0,3,16.0,3,4.0,3.0,3.0,0,1,0,2.0,22783.0,Self Enquiry,Small Business,Male,Deluxe,Single,Manager
+60.0,1,13.0,2,3.0,5.0,6.0,0,5,0,0.0,34566.0,Self Enquiry,Salaried,Female,King,Divorced,VP
+32.0,1,27.0,4,4.0,3.0,5.0,0,3,1,1.0,28502.0,Company Invited,Salaried,Male,Standard,Divorced,Senior Manager
+27.0,1,16.0,2,3.0,5.0,2.0,0,3,1,0.0,23793.0,Company Invited,Salaried,Male,Standard,Married,Senior Manager
+29.0,1,7.0,4,6.0,4.0,2.0,1,1,1,3.0,20894.0,Self Enquiry,Salaried,Female,Basic,Single,Executive
+23.0,1,12.0,3,3.0,4.0,3.0,1,4,0,1.0,21006.0,Self Enquiry,Salaried,Male,Basic,Married,Executive
+39.0,3,9.0,3,4.0,5.0,5.0,0,4,0,2.0,25571.0,Self Enquiry,Salaried,Female,Deluxe,Married,Manager

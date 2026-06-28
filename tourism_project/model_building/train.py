@@ -48,10 +48,10 @@ if token is None:
 api = HfApi(token=token)
 
 # Define constants for the dataset and output paths
-Xtrain_PATH = "hf://datasets/sagarsb/tourism-prediction/Xtrain.csv"
-Xtest_PATH = "hf://datasets/sagarsb/tourism-prediction/Xtest.csv"
-ytrain_PATH = "hf://datasets/sagarsb/tourism-prediction/ytrain.csv"
-ytest_PATH = "hf://datasets/sagarsb/tourism-prediction/ytest.csv"
+Xtrain_PATH = "hf://datasets/vbsontakke/tourism-prediction/Xtrain.csv"
+Xtest_PATH = "hf://datasets/vbsontakke/tourism-prediction/Xtest.csv"
+ytrain_PATH = "hf://datasets/vbsontakke/tourism-prediction/ytrain.csv"
+ytest_PATH = "hf://datasets/vbsontakke/tourism-prediction/ytest.csv"
 
 # load files
 Xtrain = pd.read_csv(Xtrain_PATH)
