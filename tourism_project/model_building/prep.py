@@ -7,11 +7,11 @@ import os
 from sklearn.model_selection import train_test_split
 # for hugging face space authentication to upload files
 from huggingface_hub import login, HfApi
+from google.colab import userdata
 
 # Setting and retrirving token from local OS env is not working for me even
 # when I exported then in zshrc, falling back to local file based tokens
-# Note: in the GitHub pipeline, it will always use HF_TOKEN from os env
-token = os.getenv("HF_TOKEN")
+token = userdata.get("HF_TOKEN")
 if token is None:
     print("HF_TOKEN is None on local setup (os env), falling back to token file")
     with open("tokens.json", "r") as f:
@@ -90,7 +90,7 @@ for file_path in files:
     api.upload_file(
         path_or_fileobj=file_path,
         path_in_repo=file_path.split("/")[-1],  # just the filename
-        repo_id="sagarsb/tourism-prediction",
+        repo_id="vbsontakke/tourism-prediction",
         repo_type="dataset",
     )
 print("Train/test split data successfully uploaded to HugginFace data space.")

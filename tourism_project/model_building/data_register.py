@@ -1,14 +1,13 @@
 from huggingface_hub.utils import RepositoryNotFoundError, HfHubHTTPError
 from huggingface_hub import HfApi, create_repo
 import os
+from google.colab import userdata
 
-repo_id = "sagarsb/tourism-prediction"
+repo_id = "vbsontakke/tourism-prediction"
 repo_type = "dataset"
 
-# Setting and retrirving token from local OS env is not working for me even
-# when I exported then in zshrc, falling back to local file based tokens
-# Note: in the GitHub pipeline, it will always use HF_TOKEN from os env
-token = os.getenv("HF_TOKEN")
+
+token = userdata.get('HF_TOKEN')
 
 # Initialize API client
 api = HfApi(token=token)

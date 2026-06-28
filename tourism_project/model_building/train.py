@@ -22,6 +22,7 @@ from huggingface_hub import (
 )
 from huggingface_hub.utils import RepositoryNotFoundError
 import mlflow.sklearn
+from google.colab import userdata
 
 # Dummy comment
 # set a flag whether this is pipeline run or local
@@ -36,7 +37,7 @@ if pipeline:
 # Setting and retrirving token from local OS env is not working for me even
 # when I exported then in zshrc, falling back to local file based tokens
 # Note: in the GitHub pipeline, it will always use HF_TOKEN from os env
-token = os.getenv("HF_TOKEN")
+token = userdata.get("HF_TOKEN")
 if token is None:
     print("HF_TOKEN is None on local setup (os env), falling back to token file")
     with open("tokens.json", "r") as f:
@@ -134,7 +135,7 @@ with mlflow.start_run():
     # Store and evaluate the best model
     best_model = grid_search.best_estimator_
 
-    classification_threshold = 0.5
+    classification_threshold = 0.45
 
     y_pred_train_proba = best_model.predict_proba(Xtrain)[:, 1]
     y_pred_train = (y_pred_train_proba >= classification_threshold).astype(int)
@@ -168,7 +169,7 @@ with mlflow.start_run():
         print(f"Model saved as artifact at: {model_path}")
         
         # Repo details
-        repo_id = "sagarsb/tourism-prediction"
+        repo_id = "vbsontakke/tourism-prediction"
         repo_type = "model" 
         
         # Check if repo exists; create if missing
