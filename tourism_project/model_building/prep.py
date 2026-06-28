@@ -20,7 +20,7 @@ if token is None:
 
 # Define constants for the dataset and output paths
 api = HfApi(token=token)
-DATASET_PATH = "hf://datasets/sagarsb/tourism-prediction/tourism.csv"
+DATASET_PATH = "hf://datasets/vbsontakke/tourism-prediction/tourism.csv"
 tourism_dataset = pd.read_csv(DATASET_PATH)
 print("Dataset loaded successfully.")
 
@@ -90,7 +90,7 @@ for file_path in files:
     api.upload_file(
         path_or_fileobj=file_path,
         path_in_repo=file_path.split("/")[-1],  # just the filename
-        repo_id="sagarsb/tourism-prediction",
+        repo_id="vbsontakke/tourism-prediction",
         repo_type="dataset",
     )
 print("Train/test split data successfully uploaded to HugginFace data space.")
