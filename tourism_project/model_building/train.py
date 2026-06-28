@@ -22,7 +22,6 @@ from huggingface_hub import (
 )
 from huggingface_hub.utils import RepositoryNotFoundError
 import mlflow.sklearn
-from google.colab import userdata
 
 # Dummy comment
 # set a flag whether this is pipeline run or local
@@ -37,7 +36,7 @@ if pipeline:
 # Setting and retrirving token from local OS env is not working for me even
 # when I exported then in zshrc, falling back to local file based tokens
 # Note: in the GitHub pipeline, it will always use HF_TOKEN from os env
-token = userdata.get("HF_TOKEN")
+token = os.getenv("HF_TOKEN")
 if token is None:
     print("HF_TOKEN is None on local setup (os env), falling back to token file")
     with open("tokens.json", "r") as f:
